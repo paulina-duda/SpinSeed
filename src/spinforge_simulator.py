@@ -1696,11 +1696,16 @@ import pandas as pd
 def generate_random_metabolite_set(ranges: dict[str, tuple[float, float]], spinbase: dict) -> list[dict]:
     metabolites = spinbase.get("metabolites", [])
     metabolite_map = {met_obj.get("hmdb_id", "").lower(): met_obj for met_obj in metabolites}
+    # Reference standards (e.g. TSP-d4) may be listed in a panel, but SpinBase keeps
+    # them under "standards"; the standard path adds them, so they are not sampled here.
+    standard_aliases = {str(std.get("alias", "")).lower() for std in spinbase.get("standards", [])}
 
     metadata = []
     for hmdb_id, (min_val, max_val) in ranges.items():
         hmdb_key = hmdb_id.lower()
         if hmdb_key not in metabolite_map:
+            if hmdb_key in standard_aliases:
+                continue
             raise ValueError(f"Panel ID missing from SpinBase: {hmdb_id}")
         min_val = max(0.0, min_val)
         if max_val < min_val:
