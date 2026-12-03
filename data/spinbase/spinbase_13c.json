@@ -1,0 +1,4321 @@
+{
+  "metabolites": [
+    {
+      "hmdb_id": "HMDB0000014",
+      "name": "Deoxycytidine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 168.9333,
+          "intensity": 0.04891096675582729
+        },
+        {
+          "center": 160.1374,
+          "intensity": 0.03599541459686664
+        },
+        {
+          "center": 144.2272,
+          "intensity": 0.11952617500955293
+        },
+        {
+          "center": 98.9335,
+          "intensity": 0.12059610240733665
+        },
+        {
+          "center": 89.3179,
+          "intensity": 0.14520443255636226
+        },
+        {
+          "center": 88.7721,
+          "intensity": 0.12380588460068781
+        },
+        {
+          "center": 73.2842,
+          "intensity": 0.13488727550630492
+        },
+        {
+          "center": 64.0716,
+          "intensity": 0.1200611387084448
+        },
+        {
+          "center": 41.9344,
+          "intensity": 0.13756209400076425
+        },
+        {
+          "center": -0.0005,
+          "intensity": 0.013450515857852504
+        }
+      ],
+      "source_files": [
+        "HMDB0000014_nmroned_1119_28324.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000020",
+      "name": "p-Hydroxyphenylacetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 184.0612,
+          "intensity": 0.029612347451543432
+        },
+        {
+          "center": 156.586,
+          "intensity": 0.056532663316582916
+        },
+        {
+          "center": 133.097,
+          "intensity": 0.3316582914572864
+        },
+        {
+          "center": 132.0254,
+          "intensity": 0.046661880832735106
+        },
+        {
+          "center": 118.1371,
+          "intensity": 0.34099066762383345
+        },
+        {
+          "center": 46.1582,
+          "intensity": 0.1816223977027997
+        },
+        {
+          "center": 0.0022,
+          "intensity": 0.01292175161521895
+        }
+      ],
+      "source_files": [
+        "HMDB0000020_nmroned_1121_28328.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000033",
+      "name": "Carnosine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 179.8811,
+          "intensity": 0.06967469502658744
+        },
+        {
+          "center": 174.2968,
+          "intensity": 0.0756959649671567
+        },
+        {
+          "center": 137.542,
+          "intensity": 0.11940882076947137
+        },
+        {
+          "center": 134.5028,
+          "intensity": 0.05638098217078511
+        },
+        {
+          "center": 119.9907,
+          "intensity": 0.11065060994682516
+        },
+        {
+          "center": 57.5083,
+          "intensity": 0.14857679074132
+        },
+        {
+          "center": 38.6495,
+          "intensity": 0.1302783859868627
+        },
+        {
+          "center": 34.876,
+          "intensity": 0.14279011573350017
+        },
+        {
+          "center": 30.9226,
+          "intensity": 0.13066937754144511
+        },
+        {
+          "center": 0.0002,
+          "intensity": 0.015874257116046293
+        }
+      ],
+      "source_files": [
+        "HMDB0000033_nmroned_1123_28336.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000039",
+      "name": "Butyric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 186.6744,
+          "intensity": 0.06235735561486984
+        },
+        {
+          "center": 42.2791,
+          "intensity": 0.267687903756141
+        },
+        {
+          "center": 22.0105,
+          "intensity": 0.32021972070712934
+        },
+        {
+          "center": 15.933,
+          "intensity": 0.3052879965958764
+        },
+        {
+          "center": 0.0006,
+          "intensity": 0.04444702332598352
+        }
+      ],
+      "source_files": [
+        "HMDB0000039_nmroned_1124_28344.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000042",
+      "name": "Acetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 184.1082,
+          "intensity": 0.15224463240078073
+        },
+        {
+          "center": 25.9762,
+          "intensity": 0.6180871828236826
+        },
+        {
+          "center": 0.0018,
+          "intensity": 0.22966818477553677
+        }
+      ],
+      "source_files": [
+        "HMDB0000042_nmroned_1126_28349.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000043",
+      "name": "Betaine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 171.8354,
+          "intensity": 0.09183155758498224
+        },
+        {
+          "center": 68.9347,
+          "intensity": 0.21681041772365972
+        },
+        {
+          "center": 56.0672,
+          "intensity": 0.6387620497209539
+        },
+        {
+          "center": -0.0005,
+          "intensity": 0.05259597497040419
+        }
+      ],
+      "source_files": [
+        "HMDB0000043_nmroned_5277_2757931.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000050",
+      "name": "Adenosine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 158.4073,
+          "intensity": 0.042813930039556344
+        },
+        {
+          "center": 155.2833,
+          "intensity": 0.09408206003257581
+        },
+        {
+          "center": 151.182,
+          "intensity": 0.0250523539905375
+        },
+        {
+          "center": 143.2815,
+          "intensity": 0.1056387186845575
+        },
+        {
+          "center": 121.8545,
+          "intensity": 0.025905530132630108
+        },
+        {
+          "center": 90.9971,
+          "intensity": 0.13379353137361358
+        },
+        {
+          "center": 88.4627,
+          "intensity": 0.14736678817963236
+        },
+        {
+          "center": 76.4381,
+          "intensity": 0.13604281393003953
+        },
+        {
+          "center": 73.3395,
+          "intensity": 0.14496238268828046
+        },
+        {
+          "center": 64.2926,
+          "intensity": 0.11928953695803925
+        },
+        {
+          "center": -0.001,
+          "intensity": 0.0250523539905375
+        }
+      ],
+      "source_files": [
+        "HMDB0000050_nmroned_1131_28371.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000056",
+      "name": "beta-Alanine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 181.004,
+          "intensity": 0.12554744525547445
+        },
+        {
+          "center": 39.489,
+          "intensity": 0.36885644768856446
+        },
+        {
+          "center": 36.3185,
+          "intensity": 0.46228710462287104
+        },
+        {
+          "center": 0.0009,
+          "intensity": 0.04330900243309002
+        }
+      ],
+      "source_files": [
+        "HMDB0000056_nmroned_1133_28380.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000060",
+      "name": "Acetoacetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 212.85,
+          "intensity": 0.10863683662851197
+        },
+        {
+          "center": 177.3826,
+          "intensity": 0.12341311134235172
+        },
+        {
+          "center": 56.0457,
+          "intensity": 0.39542143600416235
+        },
+        {
+          "center": 32.2655,
+          "intensity": 0.29864724245577523
+        },
+        {
+          "center": 0.0027,
+          "intensity": 0.07388137356919876
+        }
+      ],
+      "source_files": [
+        "HMDB0000060_nmroned_1135_28389.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000087",
+      "name": "Dimethylamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 37.4039,
+          "intensity": 0.8112171147730558
+        },
+        {
+          "center": 0.001,
+          "intensity": 0.18878288522694422
+        }
+      ],
+      "source_files": [
+        "HMDB0000087_nmroned_1138_28401.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000092",
+      "name": "Dimethylglycine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 172.9516,
+          "intensity": 0.10765477279658432
+        },
+        {
+          "center": 62.681,
+          "intensity": 0.27965843244891736
+        },
+        {
+          "center": 46.3063,
+          "intensity": 0.5794449527294907
+        },
+        {
+          "center": 0.0,
+          "intensity": 0.03324184202500763
+        }
+      ],
+      "source_files": [
+        "HMDB0000092_nmroned_1140_28410.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000094",
+      "name": "Citric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 184.5197,
+          "intensity": 0.10641504883636803
+        },
+        {
+          "center": 181.8576,
+          "intensity": 0.2818039310261667
+        },
+        {
+          "center": 77.9092,
+          "intensity": 0.15977330278548174
+        },
+        {
+          "center": 48.4501,
+          "intensity": 0.42783070059085976
+        },
+        {
+          "center": 0.0026,
+          "intensity": 0.02417701676112384
+        }
+      ],
+      "source_files": [
+        "HMDB0000094_nmroned_1141_28414.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000097",
+      "name": "Choline",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 70.1165,
+          "intensity": 0.17564293701080883
+        },
+        {
+          "center": 58.348,
+          "intensity": 0.3011554230339173
+        },
+        {
+          "center": 56.5454,
+          "intensity": 0.4839731643682445
+        },
+        {
+          "center": 0.0,
+          "intensity": 0.039228475587029445
+        }
+      ],
+      "source_files": [
+        "HMDB0000097_nmroned_1143_28423.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000098",
+      "name": "D-Xylose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 99.3742,
+          "intensity": 0.13500485628979458
+        },
+        {
+          "center": 94.9767,
+          "intensity": 0.07611784596568222
+        },
+        {
+          "center": 78.6306,
+          "intensity": 0.12874563833231412
+        },
+        {
+          "center": 76.858,
+          "intensity": 0.12939314363826035
+        },
+        {
+          "center": 75.6265,
+          "intensity": 0.07007446311018382
+        },
+        {
+          "center": 74.2611,
+          "intensity": 0.06910320515126443
+        },
+        {
+          "center": 72.1603,
+          "intensity": 0.0743192201158315
+        },
+        {
+          "center": 72.0049,
+          "intensity": 0.12953703370624842
+        },
+        {
+          "center": 67.8729,
+          "intensity": 0.11155077520774129
+        },
+        {
+          "center": 63.6583,
+          "intensity": 0.055649483794381095
+        },
+        {
+          "center": 0.0001,
+          "intensity": 0.02050433468829814
+        }
+      ],
+      "source_files": [
+        "HMDB0000098_nmroned_1145_28432.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000107",
+      "name": "Galactitol",
+      "solubility": "organic",
+      "signals": [
+        {
+          "center": 73.0253,
+          "intensity": 0.34277467075590834
+        },
+        {
+          "center": 72.3069,
+          "intensity": 0.30200252570810027
+        },
+        {
+          "center": 66.0592,
+          "intensity": 0.3333934692404835
+        },
+        {
+          "center": 0.0008,
+          "intensity": 0.021829334295507846
+        }
+      ],
+      "source_files": [
+        "HMDB0000107_nmroned_1147_28440.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000108",
+      "name": "Ethanol",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 60.2145,
+          "intensity": 0.34318901795142553
+        },
+        {
+          "center": 19.5524,
+          "intensity": 0.5015839493136219
+        },
+        {
+          "center": -0.001,
+          "intensity": 0.15522703273495247
+        }
+      ],
+      "source_files": [
+        "HMDB0000108_nmroned_1148_28444.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000112",
+      "name": "gamma-Aminobutyric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 184.145,
+          "intensity": 0.08870214752567693
+        },
+        {
+          "center": 42.2134,
+          "intensity": 0.21590597023122976
+        },
+        {
+          "center": 37.0692,
+          "intensity": 0.3050475091997583
+        },
+        {
+          "center": 26.358,
+          "intensity": 0.36683693085077174
+        },
+        {
+          "center": 0.0001,
+          "intensity": 0.023507442192563302
+        }
+      ],
+      "source_files": [
+        "HMDB0000112_nmroned_1150_28452.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000122",
+      "name": "D-Glucose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 98.6607,
+          "intensity": 0.10939643347050754
+        },
+        {
+          "center": 94.844,
+          "intensity": 0.0644718792866941
+        },
+        {
+          "center": 78.6312,
+          "intensity": 0.13031550068587106
+        },
+        {
+          "center": 78.585,
+          "intensity": 0.12455418381344306
+        },
+        {
+          "center": 76.9841,
+          "intensity": 0.1082304526748971
+        },
+        {
+          "center": 75.5848,
+          "intensity": 0.06371742112482852
+        },
+        {
+          "center": 74.2991,
+          "intensity": 0.06296296296296296
+        },
+        {
+          "center": 74.1522,
+          "intensity": 0.06419753086419752
+        },
+        {
+          "center": 72.4053,
+          "intensity": 0.11618655692729767
+        },
+        {
+          "center": 63.5489,
+          "intensity": 0.09190672153635115
+        },
+        {
+          "center": 63.4031,
+          "intensity": 0.04876543209876543
+        },
+        {
+          "center": -0.0007,
+          "intensity": 0.015294924554183811
+        }
+      ],
+      "source_files": [
+        "HMDB0000122_nmroned_5260_2734641.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000123",
+      "name": "Glycine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 175.1177,
+          "intensity": 0.24042632296443175
+        },
+        {
+          "center": 44.3542,
+          "intensity": 0.6749287396207709
+        },
+        {
+          "center": 0.001,
+          "intensity": 0.08464493741479738
+        }
+      ],
+      "source_files": [
+        "HMDB0000123_nmroned_1153_28465.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000125",
+      "name": "Glutathione",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 178.8893,
+          "intensity": 0.032172419178510075
+        },
+        {
+          "center": 177.7198,
+          "intensity": 0.05926909261283773
+        },
+        {
+          "center": 176.7275,
+          "intensity": 0.04099640793378104
+        },
+        {
+          "center": 174.3582,
+          "intensity": 0.050757457441824146
+        },
+        {
+          "center": 58.4013,
+          "intensity": 0.11065125722317663
+        },
+        {
+          "center": 57.0069,
+          "intensity": 0.13891925659846946
+        },
+        {
+          "center": 46.127,
+          "intensity": 0.12947056067468374
+        },
+        {
+          "center": 34.1111,
+          "intensity": 0.13407777604248008
+        },
+        {
+          "center": 28.955,
+          "intensity": 0.14836795252225518
+        },
+        {
+          "center": 28.3248,
+          "intensity": 0.14422926753084492
+        },
+        {
+          "center": 0.0013,
+          "intensity": 0.011088552241136966
+        }
+      ],
+      "source_files": [
+        "HMDB0000125_nmroned_1155_28474.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000127",
+      "name": "D-Glucuronic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 179.4913,
+          "intensity": 0.01771911047687002
+        },
+        {
+          "center": 178.5225,
+          "intensity": 0.026221905101676775
+        },
+        {
+          "center": 98.6345,
+          "intensity": 0.1034011178499227
+        },
+        {
+          "center": 94.8606,
+          "intensity": 0.07658461172553217
+        },
+        {
+          "center": 78.8489,
+          "intensity": 0.10524438102033534
+        },
+        {
+          "center": 78.3744,
+          "intensity": 0.10649304316803425
+        },
+        {
+          "center": 76.8411,
+          "intensity": 0.10928766797478891
+        },
+        {
+          "center": 75.3811,
+          "intensity": 0.07949815673682958
+        },
+        {
+          "center": 74.8615,
+          "intensity": 0.08157926031632774
+        },
+        {
+          "center": 74.601,
+          "intensity": 0.11297419431561422
+        },
+        {
+          "center": 74.4966,
+          "intensity": 0.0871090498275657
+        },
+        {
+          "center": 74.1209,
+          "intensity": 0.08104411939588536
+        },
+        {
+          "center": -0.0006,
+          "intensity": 0.012843382090617196
+        }
+      ],
+      "source_files": [
+        "HMDB0000127_nmroned_1156_28478.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000128",
+      "name": "Guanidoacetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.6724,
+          "intensity": 0.15116631323841262
+        },
+        {
+          "center": 159.8949,
+          "intensity": 0.185701302635565
+        },
+        {
+          "center": 47.5187,
+          "intensity": 0.5755831566192063
+        },
+        {
+          "center": 0.0857,
+          "intensity": 0.08754922750681612
+        }
+      ],
+      "source_files": [
+        "HMDB0000128_nmroned_1158_28486.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000131",
+      "name": "Glycerol",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 74.8686,
+          "intensity": 0.2905577834487787
+        },
+        {
+          "center": 65.3182,
+          "intensity": 0.6926722566532993
+        },
+        {
+          "center": 0.0023,
+          "intensity": 0.016769959897921984
+        }
+      ],
+      "source_files": [
+        "HMDB0000131_nmroned_1159_28490.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000133",
+      "name": "Guanosine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 156.6999,
+          "intensity": 0.056872037914691934
+        },
+        {
+          "center": 140.6077,
+          "intensity": 0.05030987969376594
+        },
+        {
+          "center": 90.3681,
+          "intensity": 0.06841657552558025
+        },
+        {
+          "center": 88.0477,
+          "intensity": 0.07412808360675659
+        },
+        {
+          "center": 76.2338,
+          "intensity": 0.0940576011666059
+        },
+        {
+          "center": 73.1899,
+          "intensity": 0.07376351926114959
+        },
+        {
+          "center": 64.1753,
+          "intensity": 0.06513549641511726
+        },
+        {
+          "center": 57.0035,
+          "intensity": 0.09563737999756956
+        },
+        {
+          "center": 21.7217,
+          "intensity": 0.0929639081297849
+        },
+        {
+          "center": 17.6369,
+          "intensity": 0.09782476607121157
+        },
+        {
+          "center": -0.0018,
+          "intensity": 0.23089075221776642
+        }
+      ],
+      "source_files": [
+        "HMDB0000133_nmroned_1161_28498.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000134",
+      "name": "Fumaric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.2364,
+          "intensity": 0.2226093689508324
+        },
+        {
+          "center": 137.953,
+          "intensity": 0.7355787843592723
+        },
+        {
+          "center": 0.0003,
+          "intensity": 0.041811846689895474
+        }
+      ],
+      "source_files": [
+        "HMDB0000134_nmroned_1163_28507.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000142",
+      "name": "Formic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 171.8986,
+          "intensity": 0.7550452331245651
+        },
+        {
+          "center": -0.001,
+          "intensity": 0.24495476687543494
+        }
+      ],
+      "source_files": [
+        "HMDB0000142_nmroned_1165_28515.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000143",
+      "name": "D-Galactose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 99.2171,
+          "intensity": 0.11708028469218594
+        },
+        {
+          "center": 95.0388,
+          "intensity": 0.05543021675994366
+        },
+        {
+          "center": 77.8287,
+          "intensity": 0.11947349396088598
+        },
+        {
+          "center": 75.6171,
+          "intensity": 0.10844229498797163
+        },
+        {
+          "center": 74.7518,
+          "intensity": 0.10439128971543246
+        },
+        {
+          "center": 73.1685,
+          "intensity": 0.057112942026998396
+        },
+        {
+          "center": 72.1044,
+          "intensity": 0.051877796751717
+        },
+        {
+          "center": 71.982,
+          "intensity": 0.05700076034252807
+        },
+        {
+          "center": 71.5519,
+          "intensity": 0.1009261221284605
+        },
+        {
+          "center": 71.1794,
+          "intensity": 0.057449487080409346
+        },
+        {
+          "center": 63.9399,
+          "intensity": 0.05055654580128885
+        },
+        {
+          "center": 63.7496,
+          "intensity": 0.10040260760093235
+        },
+        {
+          "center": -0.0008,
+          "intensity": 0.01985615815124584
+        }
+      ],
+      "source_files": [
+        "HMDB0000143_nmroned_1166_28521.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000148",
+      "name": "L-Glutamic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 183.9132,
+          "intensity": 0.10151153540175019
+        },
+        {
+          "center": 177.2298,
+          "intensity": 0.10278440731901352
+        },
+        {
+          "center": 57.572,
+          "intensity": 0.21066030230708035
+        },
+        {
+          "center": 36.2348,
+          "intensity": 0.247096260938743
+        },
+        {
+          "center": 29.698,
+          "intensity": 0.3023070803500398
+        },
+        {
+          "center": -0.0008,
+          "intensity": 0.03564041368337311
+        }
+      ],
+      "source_files": [
+        "HMDB0000148_nmroned_1168_28527.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000149",
+      "name": "Ethanolamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 60.4897,
+          "intensity": 0.5274847307051639
+        },
+        {
+          "center": 44.1898,
+          "intensity": 0.3942254303164909
+        },
+        {
+          "center": 0.0012,
+          "intensity": 0.07828983897834536
+        }
+      ],
+      "source_files": [
+        "HMDB0000149_nmroned_1170_28535.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000150",
+      "name": "Gluconolactone",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 181.0992,
+          "intensity": 0.03165963119306821
+        },
+        {
+          "center": 76.7394,
+          "intensity": 0.13352588313708064
+        },
+        {
+          "center": 75.7719,
+          "intensity": 0.015996445234392358
+        },
+        {
+          "center": 75.3189,
+          "intensity": 0.18584758942457233
+        },
+        {
+          "center": 74.0262,
+          "intensity": 0.18606976227505
+        },
+        {
+          "center": 73.7279,
+          "intensity": 0.20351033103754723
+        },
+        {
+          "center": 72.9998,
+          "intensity": 0.016662963785825373
+        },
+        {
+          "center": 65.4372,
+          "intensity": 0.21106420795378805
+        },
+        {
+          "center": -0.0012,
+          "intensity": 0.01566318595867585
+        }
+      ],
+      "source_files": [
+        "HMDB0000150_nmroned_1172_28544.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000156",
+      "name": "Malic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 183.5815,
+          "intensity": 0.12296398256480844
+        },
+        {
+          "center": 182.4085,
+          "intensity": 0.0658407891718284
+        },
+        {
+          "center": 73.1173,
+          "intensity": 0.3282863041982106
+        },
+        {
+          "center": 45.3412,
+          "intensity": 0.43587978894241797
+        },
+        {
+          "center": 0.0005,
+          "intensity": 0.047029135122734565
+        }
+      ],
+      "source_files": [
+        "HMDB0000156_nmroned_1173_28548.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000158",
+      "name": "L-Tyrosine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.0557,
+          "intensity": 0.06578419574809466
+        },
+        {
+          "center": 157.7515,
+          "intensity": 0.06297633373445648
+        },
+        {
+          "center": 133.4537,
+          "intensity": 0.2815884476534296
+        },
+        {
+          "center": 118.6299,
+          "intensity": 0.28760529482551145
+        },
+        {
+          "center": 58.9982,
+          "intensity": 0.11271560369033294
+        },
+        {
+          "center": 38.3865,
+          "intensity": 0.11592458884877659
+        },
+        {
+          "center": -0.0001,
+          "intensity": 0.07340553549939832
+        }
+      ],
+      "source_files": [
+        "HMDB0000158_nmroned_1175_28557.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000159",
+      "name": "L-Phenylalanine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.6348,
+          "intensity": 0.049854992404364036
+        },
+        {
+          "center": 137.892,
+          "intensity": 0.048335865211987294
+        },
+        {
+          "center": 132.0327,
+          "intensity": 0.2623946968650739
+        },
+        {
+          "center": 131.7593,
+          "intensity": 0.2618422869769369
+        },
+        {
+          "center": 130.3165,
+          "intensity": 0.1307830410164342
+        },
+        {
+          "center": 58.896,
+          "intensity": 0.11448694931639276
+        },
+        {
+          "center": 39.1284,
+          "intensity": 0.11945863830962575
+        },
+        {
+          "center": 0.0012,
+          "intensity": 0.012843529899185196
+        }
+      ],
+      "source_files": [
+        "HMDB0000159_nmroned_1177_28566.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000161",
+      "name": "L-Alanine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 178.4804,
+          "intensity": 0.13038951494365505
+        },
+        {
+          "center": 53.425,
+          "intensity": 0.346031357177854
+        },
+        {
+          "center": 18.9577,
+          "intensity": 0.48603625673689366
+        },
+        {
+          "center": -0.0038,
+          "intensity": 0.03754287114159725
+        }
+      ],
+      "source_files": [
+        "HMDB0000161_nmroned_1178_28570.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000162",
+      "name": "L-Proline",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.3356,
+          "intensity": 0.0695994747209455
+        },
+        {
+          "center": 64.0059,
+          "intensity": 0.18918253447143796
+        },
+        {
+          "center": 48.8949,
+          "intensity": 0.20633617859487852
+        },
+        {
+          "center": 31.632,
+          "intensity": 0.2651017728168089
+        },
+        {
+          "center": 26.426,
+          "intensity": 0.25196979645436635
+        },
+        {
+          "center": -0.004,
+          "intensity": 0.017810242941562703
+        }
+      ],
+      "source_files": [
+        "HMDB0000162_nmroned_1179_28574.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000163",
+      "name": "D-Maltose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 102.3333,
+          "intensity": 0.035523532876418934
+        },
+        {
+          "center": 102.2504,
+          "intensity": 0.05206548511458557
+        },
+        {
+          "center": 98.4981,
+          "intensity": 0.06140233454701221
+        },
+        {
+          "center": 94.6082,
+          "intensity": 0.03705290212036839
+        },
+        {
+          "center": 79.7278,
+          "intensity": 0.02607624759049047
+        },
+        {
+          "center": 79.5151,
+          "intensity": 0.03969332298136646
+        },
+        {
+          "center": 78.9265,
+          "intensity": 0.06049876847290641
+        },
+        {
+          "center": 77.2633,
+          "intensity": 0.05859793317626901
+        },
+        {
+          "center": 76.7767,
+          "intensity": 0.05931074641250803
+        },
+        {
+          "center": 75.9394,
+          "intensity": 0.039218114157207114
+        },
+        {
+          "center": 75.6198,
+          "intensity": 0.06817238702077533
+        },
+        {
+          "center": 75.3853,
+          "intensity": 0.07210791925465838
+        },
+        {
+          "center": 74.5022,
+          "intensity": 0.03949253052045406
+        },
+        {
+          "center": 74.4097,
+          "intensity": 0.05772448597130007
+        },
+        {
+          "center": 74.0522,
+          "intensity": 0.0366078121653459
+        },
+        {
+          "center": 72.6694,
+          "intensity": 0.03538632469479546
+        },
+        {
+          "center": 72.0917,
+          "intensity": 0.0712578978367959
+        },
+        {
+          "center": 63.4968,
+          "intensity": 0.04271190297708289
+        },
+        {
+          "center": 63.3545,
+          "intensity": 0.03057399871492825
+        },
+        {
+          "center": 63.2406,
+          "intensity": 0.06998621225101735
+        },
+        {
+          "center": -0.0004,
+          "intensity": 0.006539141143713858
+        }
+      ],
+      "source_files": [
+        "HMDB0000163_nmroned_1181_28583.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000164",
+      "name": "Methylamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 27.5194,
+          "intensity": 0.7384376214535562
+        },
+        {
+          "center": -0.0011,
+          "intensity": 0.2615623785464439
+        }
+      ],
+      "source_files": [
+        "HMDB0000164_nmroned_1182_28587.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000167",
+      "name": "L-Threonine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 175.678,
+          "intensity": 0.10062758522322066
+        },
+        {
+          "center": 68.7431,
+          "intensity": 0.28580088432463274
+        },
+        {
+          "center": 63.271,
+          "intensity": 0.2751034089288262
+        },
+        {
+          "center": 22.1685,
+          "intensity": 0.2966053344743974
+        },
+        {
+          "center": -0.0028,
+          "intensity": 0.04186278704892312
+        }
+      ],
+      "source_files": [
+        "HMDB0000167_nmroned_1184_28596.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000168",
+      "name": "L-Asparagine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.258,
+          "intensity": 0.10987490313295695
+        },
+        {
+          "center": 176.2422,
+          "intensity": 0.177626480681944
+        },
+        {
+          "center": 54.0918,
+          "intensity": 0.345344846673309
+        },
+        {
+          "center": 37.4419,
+          "intensity": 0.3070408502158751
+        },
+        {
+          "center": 0.0011,
+          "intensity": 0.060112919295914974
+        }
+      ],
+      "source_files": [
+        "HMDB0000168_nmroned_1186_28605.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000169",
+      "name": "D-Mannose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 96.8018,
+          "intensity": 0.11520493609519612
+        },
+        {
+          "center": 96.424,
+          "intensity": 0.059233142353459674
+        },
+        {
+          "center": 78.8489,
+          "intensity": 0.05867489349199353
+        },
+        {
+          "center": 75.8598,
+          "intensity": 0.0540913765241663
+        },
+        {
+          "center": 75.106,
+          "intensity": 0.11523431761422065
+        },
+        {
+          "center": 74.0241,
+          "intensity": 0.05194652563537534
+        },
+        {
+          "center": 73.5034,
+          "intensity": 0.10389305127075069
+        },
+        {
+          "center": 73.0486,
+          "intensity": 0.11329513735860144
+        },
+        {
+          "center": 69.6435,
+          "intensity": 0.11091523431761421
+        },
+        {
+          "center": 69.3994,
+          "intensity": 0.06155428235639782
+        },
+        {
+          "center": 63.7468,
+          "intensity": 0.14158954017922726
+        },
+        {
+          "center": 0.0008,
+          "intensity": 0.014367562802996912
+        }
+      ],
+      "source_files": [
+        "HMDB0000169_nmroned_5262_2734682.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000172",
+      "name": "L-Isoleucine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.8182,
+          "intensity": 0.06010815786445749
+        },
+        {
+          "center": 62.4276,
+          "intensity": 0.1587159130134622
+        },
+        {
+          "center": 38.5959,
+          "intensity": 0.20349787136117825
+        },
+        {
+          "center": 27.0991,
+          "intensity": 0.19622598089978138
+        },
+        {
+          "center": 17.3512,
+          "intensity": 0.1851800713381659
+        },
+        {
+          "center": 13.7528,
+          "intensity": 0.18246461857093546
+        },
+        {
+          "center": -0.0009,
+          "intensity": 0.01380738695201933
+        }
+      ],
+      "source_files": [
+        "HMDB0000172_nmroned_1189_28618.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000174",
+      "name": "L-Fucose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 98.9321,
+          "intensity": 0.10094543288915357
+        },
+        {
+          "center": 94.908,
+          "intensity": 0.04057172634556688
+        },
+        {
+          "center": 75.6825,
+          "intensity": 0.09848879624804585
+        },
+        {
+          "center": 74.6167,
+          "intensity": 0.04354946772872775
+        },
+        {
+          "center": 74.4627,
+          "intensity": 0.0979676915059927
+        },
+        {
+          "center": 74.1784,
+          "intensity": 0.09908434452467803
+        },
+        {
+          "center": 73.4742,
+          "intensity": 0.102434303580734
+        },
+        {
+          "center": 72.0236,
+          "intensity": 0.04094394401846199
+        },
+        {
+          "center": 70.8474,
+          "intensity": 0.04124171815677808
+        },
+        {
+          "center": 68.9221,
+          "intensity": 0.042953919452095576
+        },
+        {
+          "center": 18.149,
+          "intensity": 0.14144271570014144
+        },
+        {
+          "center": 18.0983,
+          "intensity": 0.14002828854314
+        },
+        {
+          "center": -0.0624,
+          "intensity": 0.01034765130648403
+        }
+      ],
+      "source_files": [
+        "HMDB0000174_nmroned_5280_2765987.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000177",
+      "name": "L-Histidine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.4252,
+          "intensity": 0.1026517000162681
+        },
+        {
+          "center": 138.2868,
+          "intensity": 0.168103682012906
+        },
+        {
+          "center": 133.1226,
+          "intensity": 0.08641071525405347
+        },
+        {
+          "center": 119.9952,
+          "intensity": 0.20286318529363917
+        },
+        {
+          "center": 57.2699,
+          "intensity": 0.20153462393579524
+        },
+        {
+          "center": 30.065,
+          "intensity": 0.20546608101512934
+        },
+        {
+          "center": -0.0006,
+          "intensity": 0.03297001247220867
+        }
+      ],
+      "source_files": [
+        "HMDB0000177_nmroned_1193_28634.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000182",
+      "name": "L-Lysine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.2939,
+          "intensity": 0.07481571129937287
+        },
+        {
+          "center": 57.3942,
+          "intensity": 0.14930135328418967
+        },
+        {
+          "center": 42.0007,
+          "intensity": 0.15447243921223455
+        },
+        {
+          "center": 32.6477,
+          "intensity": 0.19661128837055783
+        },
+        {
+          "center": 29.1453,
+          "intensity": 0.20904389921883595
+        },
+        {
+          "center": 24.0847,
+          "intensity": 0.19683133458026186
+        },
+        {
+          "center": 0.0007,
+          "intensity": 0.018923974034547254
+        }
+      ],
+      "source_files": [
+        "HMDB0000182_nmroned_1194_28638.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000186",
+      "name": "Alpha-Lactose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 105.5855,
+          "intensity": 0.06114883900240207
+        },
+        {
+          "center": 105.5593,
+          "intensity": 0.043504047922659474
+        },
+        {
+          "center": 98.503,
+          "intensity": 0.05756057056433677
+        },
+        {
+          "center": 94.568,
+          "intensity": 0.03614958038017852
+        },
+        {
+          "center": 81.2219,
+          "intensity": 0.025458912843628605
+        },
+        {
+          "center": 81.1018,
+          "intensity": 0.04090922570505027
+        },
+        {
+          "center": 78.0343,
+          "intensity": 0.09580083627413186
+        },
+        {
+          "center": 77.4708,
+          "intensity": 0.06418848788588713
+        },
+        {
+          "center": 77.1313,
+          "intensity": 0.055217816790723885
+        },
+        {
+          "center": 76.6522,
+          "intensity": 0.05594436701165446
+        },
+        {
+          "center": 75.3496,
+          "intensity": 0.08040983363482697
+        },
+        {
+          "center": 74.1725,
+          "intensity": 0.03462234216067139
+        },
+        {
+          "center": 73.9734,
+          "intensity": 0.03358441327362771
+        },
+        {
+          "center": 73.7376,
+          "intensity": 0.08098810830046559
+        },
+        {
+          "center": 72.7985,
+          "intensity": 0.036134752824649334
+        },
+        {
+          "center": 71.3337,
+          "intensity": 0.06521158921740162
+        },
+        {
+          "center": 63.7675,
+          "intensity": 0.06710951632513863
+        },
+        {
+          "center": 62.9033,
+          "intensity": 0.03537854749266036
+        },
+        {
+          "center": 62.7764,
+          "intensity": 0.023857536846475492
+        },
+        {
+          "center": -0.0039,
+          "intensity": 0.0068206755434299104
+        }
+      ],
+      "source_files": [
+        "HMDB0000186_nmroned_1196_28646.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000190",
+      "name": "L-Lactic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 185.0763,
+          "intensity": 0.07854014598540146
+        },
+        {
+          "center": 71.2486,
+          "intensity": 0.32175182481751824
+        },
+        {
+          "center": 22.8053,
+          "intensity": 0.5547445255474452
+        },
+        {
+          "center": -0.0013,
+          "intensity": 0.044963503649635035
+        }
+      ],
+      "source_files": [
+        "HMDB0000190_nmroned_1197_28650.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000191",
+      "name": "L-Aspartic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 180.2021,
+          "intensity": 0.16634548678023586
+        },
+        {
+          "center": 176.9132,
+          "intensity": 0.14688198566252988
+        },
+        {
+          "center": 55.0939,
+          "intensity": 0.254297386880444
+        },
+        {
+          "center": 39.3036,
+          "intensity": 0.34857010714561015
+        },
+        {
+          "center": -0.0023,
+          "intensity": 0.08390503353118015
+        }
+      ],
+      "source_files": [
+        "HMDB0000191_nmroned_1199_28658.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000202",
+      "name": "Methylmalonic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 183.4855,
+          "intensity": 0.15349887133182843
+        },
+        {
+          "center": 54.7101,
+          "intensity": 0.37516930022573364
+        },
+        {
+          "center": 17.9098,
+          "intensity": 0.4347629796839729
+        },
+        {
+          "center": 0.0005,
+          "intensity": 0.03656884875846501
+        }
+      ],
+      "source_files": [
+        "HMDB0000202_nmroned_1201_28666.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000208",
+      "name": "Oxoglutaric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 208.1239,
+          "intensity": 0.06404199475065618
+        },
+        {
+          "center": 183.9309,
+          "intensity": 0.1130941965587635
+        },
+        {
+          "center": 172.5925,
+          "intensity": 0.07232429279673375
+        },
+        {
+          "center": 38.5129,
+          "intensity": 0.35468066491688544
+        },
+        {
+          "center": 33.2928,
+          "intensity": 0.3552639253426655
+        },
+        {
+          "center": -0.0006,
+          "intensity": 0.04059492563429572
+        }
+      ],
+      "source_files": [
+        "HMDB0000208_nmroned_1202_28670.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000209",
+      "name": "Phenylacetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 183.5784,
+          "intensity": 0.024198427102238355
+        },
+        {
+          "center": 140.0212,
+          "intensity": 0.025710828796128248
+        },
+        {
+          "center": 131.8188,
+          "intensity": 0.2749546279491833
+        },
+        {
+          "center": 131.3026,
+          "intensity": 0.28735632183908044
+        },
+        {
+          "center": 129.0737,
+          "intensity": 0.17649727767695098
+        },
+        {
+          "center": 47.1155,
+          "intensity": 0.19404113732607378
+        },
+        {
+          "center": -0.0021,
+          "intensity": 0.017241379310344824
+        }
+      ],
+      "source_files": [
+        "HMDB0000209_nmroned_1204_28678.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000211",
+      "name": "myo-Inositol",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 77.1385,
+          "intensity": 0.17023654311789904
+        },
+        {
+          "center": 75.216,
+          "intensity": 0.32996833674799775
+        },
+        {
+          "center": 74.9714,
+          "intensity": 0.15960762401440365
+        },
+        {
+          "center": 73.9303,
+          "intensity": 0.329111566399702
+        },
+        {
+          "center": -0.0019,
+          "intensity": 0.011075929719997516
+        }
+      ],
+      "source_files": [
+        "HMDB0000211_nmroned_1205_28682.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000214",
+      "name": "Ornithine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.9523,
+          "intensity": 0.07988503757055299
+        },
+        {
+          "center": 57.0112,
+          "intensity": 0.20644759167561202
+        },
+        {
+          "center": 41.8074,
+          "intensity": 0.2002146888742685
+        },
+        {
+          "center": 30.2536,
+          "intensity": 0.23543058970185946
+        },
+        {
+          "center": 25.558,
+          "intensity": 0.2437411267703175
+        },
+        {
+          "center": 0.0018,
+          "intensity": 0.03428096540738945
+        }
+      ],
+      "source_files": [
+        "HMDB0000214_nmroned_1207_28691.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000216",
+      "name": "Norepinephrine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 147.1217,
+          "intensity": 0.08793400417006617
+        },
+        {
+          "center": 134.9212,
+          "intensity": 0.06082857401867464
+        },
+        {
+          "center": 121.1981,
+          "intensity": 0.17224186383827395
+        },
+        {
+          "center": 119.1009,
+          "intensity": 0.17070075242498411
+        },
+        {
+          "center": 116.6421,
+          "intensity": 0.1661680717976611
+        },
+        {
+          "center": 72.1048,
+          "intensity": 0.1551989846795395
+        },
+        {
+          "center": 48.1538,
+          "intensity": 0.17070075242498411
+        },
+        {
+          "center": 0.0001,
+          "intensity": 0.016226996645816335
+        }
+      ],
+      "source_files": [
+        "HMDB0000216_nmroned_1208_28695.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000217",
+      "name": "NADP",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 167.8844,
+          "intensity": 0.03250499223430219
+        },
+        {
+          "center": 158.1066,
+          "intensity": 0.030027364839878702
+        },
+        {
+          "center": 155.4081,
+          "intensity": 0.05010724058871385
+        },
+        {
+          "center": 151.6127,
+          "intensity": 0.024258560757340432
+        },
+        {
+          "center": 148.3953,
+          "intensity": 0.05339841727682863
+        },
+        {
+          "center": 144.955,
+          "intensity": 0.048960875674876114
+        },
+        {
+          "center": 142.89,
+          "intensity": 0.04910879372827453
+        },
+        {
+          "center": 142.3904,
+          "intensity": 0.05325049922343022
+        },
+        {
+          "center": 136.3162,
+          "intensity": 0.033355521041343095
+        },
+        {
+          "center": 131.3098,
+          "intensity": 0.05868648768582205
+        },
+        {
+          "center": 121.1888,
+          "intensity": 0.021300199689372086
+        },
+        {
+          "center": 102.6807,
+          "intensity": 0.05114266696250277
+        },
+        {
+          "center": 89.783,
+          "intensity": 0.03239405369425338
+        },
+        {
+          "center": 89.6992,
+          "intensity": 0.032652910287700614
+        },
+        {
+          "center": 89.2276,
+          "intensity": 0.02706900377191036
+        },
+        {
+          "center": 85.7277,
+          "intensity": 0.03757118556319799
+        },
+        {
+          "center": 85.6422,
+          "intensity": 0.035315435248872123
+        },
+        {
+          "center": 80.3257,
+          "intensity": 0.07026107536424821
+        },
+        {
+          "center": 78.7549,
+          "intensity": 0.03978995636417425
+        },
+        {
+          "center": 73.3538,
+          "intensity": 0.06608239035574291
+        },
+        {
+          "center": 72.7436,
+          "intensity": 0.06009170919310702
+        },
+        {
+          "center": 68.1673,
+          "intensity": 0.03553731232896975
+        },
+        {
+          "center": 67.5452,
+          "intensity": 0.03675763626950669
+        },
+        {
+          "center": 32.9345,
+          "intensity": 0.01020634568449079
+        },
+        {
+          "center": -0.0006,
+          "intensity": 0.010169366171141187
+        }
+      ],
+      "source_files": [
+        "HMDB0000217_nmroned_5237_2734279.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000235",
+      "name": "Thiamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 171.6133,
+          "intensity": 0.05620567375886525
+        },
+        {
+          "center": 164.4588,
+          "intensity": 0.05127068557919622
+        },
+        {
+          "center": 159.6118,
+          "intensity": 0.125
+        },
+        {
+          "center": 156.6019,
+          "intensity": 0.07597517730496454
+        },
+        {
+          "center": 145.4761,
+          "intensity": 0.04426713947990544
+        },
+        {
+          "center": 138.8216,
+          "intensity": 0.041046099290780146
+        },
+        {
+          "center": 107.3568,
+          "intensity": 0.04692671394799055
+        },
+        {
+          "center": 63.1179,
+          "intensity": 0.13286052009456267
+        },
+        {
+          "center": 53.6193,
+          "intensity": 0.12021276595744682
+        },
+        {
+          "center": 31.8749,
+          "intensity": 0.11613475177304965
+        },
+        {
+          "center": 26.7005,
+          "intensity": 0.08049645390070923
+        },
+        {
+          "center": 13.7316,
+          "intensity": 0.09736997635933807
+        },
+        {
+          "center": 0.0037,
+          "intensity": 0.01223404255319149
+        }
+      ],
+      "source_files": [
+        "HMDB0000235_nmroned_1211_28708.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000237",
+      "name": "Propionic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 187.506,
+          "intensity": 0.07387173396674583
+        },
+        {
+          "center": 33.3505,
+          "intensity": 0.41615201900237525
+        },
+        {
+          "center": 12.8492,
+          "intensity": 0.4513064133016627
+        },
+        {
+          "center": -0.0019,
+          "intensity": 0.05866983372921616
+        }
+      ],
+      "source_files": [
+        "HMDB0000237_nmroned_1213_28717.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000243",
+      "name": "Pyruvic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 207.8645,
+          "intensity": 0.1951967296882984
+        },
+        {
+          "center": 172.9025,
+          "intensity": 0.1745017884517118
+        },
+        {
+          "center": 29.1166,
+          "intensity": 0.4854368932038835
+        },
+        {
+          "center": 0.0011,
+          "intensity": 0.14486458865610627
+        }
+      ],
+      "source_files": [
+        "HMDB0000243_nmroned_1215_28726.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000247",
+      "name": "Sorbitol",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 75.7164,
+          "intensity": 0.1734051291411883
+        },
+        {
+          "center": 73.9514,
+          "intensity": 0.14830701834443735
+        },
+        {
+          "center": 73.8292,
+          "intensity": 0.15451309665054305
+        },
+        {
+          "center": 73.6749,
+          "intensity": 0.013598612758966871
+        },
+        {
+          "center": 72.4472,
+          "intensity": 0.1644610751118007
+        },
+        {
+          "center": 65.6204,
+          "intensity": 0.16920689969882266
+        },
+        {
+          "center": 65.2499,
+          "intensity": 0.16309208725015972
+        },
+        {
+          "center": -0.0013,
+          "intensity": 0.01341608104408141
+        }
+      ],
+      "source_files": [
+        "HMDB0000247_nmroned_1216_28730.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000251",
+      "name": "Taurine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 50.359,
+          "intensity": 0.4990958408679927
+        },
+        {
+          "center": 38.3126,
+          "intensity": 0.4474241083451964
+        },
+        {
+          "center": -0.0003,
+          "intensity": 0.05348005078681081
+        }
+      ],
+      "source_files": [
+        "HMDB0000251_nmroned_1218_28738.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000254",
+      "name": "Succinic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 184.9337,
+          "intensity": 0.19885328634992686
+        },
+        {
+          "center": 36.8318,
+          "intensity": 0.7622958162869173
+        },
+        {
+          "center": -0.0007,
+          "intensity": 0.03885089736315585
+        }
+      ],
+      "source_files": [
+        "HMDB0000254_nmroned_1219_28742.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000258",
+      "name": "Sucrose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 106.3573,
+          "intensity": 0.06156772882528428
+        },
+        {
+          "center": 94.847,
+          "intensity": 0.0943404384106533
+        },
+        {
+          "center": 84.0488,
+          "intensity": 0.09784253534523758
+        },
+        {
+          "center": 79.2393,
+          "intensity": 0.07034458904405724
+        },
+        {
+          "center": 76.7756,
+          "intensity": 0.08171559514030005
+        },
+        {
+          "center": 75.333,
+          "intensity": 0.09390808076440832
+        },
+        {
+          "center": 75.1032,
+          "intensity": 0.0977128280513641
+        },
+        {
+          "center": 73.8049,
+          "intensity": 0.09779929958061309
+        },
+        {
+          "center": 71.9798,
+          "intensity": 0.09014656924207705
+        },
+        {
+          "center": 65.0844,
+          "intensity": 0.07994292879069566
+        },
+        {
+          "center": 64.1392,
+          "intensity": 0.060919192355916814
+        },
+        {
+          "center": 62.8853,
+          "intensity": 0.06749102857884041
+        },
+        {
+          "center": 0.0027,
+          "intensity": 0.006269185870552121
+        }
+      ],
+      "source_files": [
+        "HMDB0000258_nmroned_1220_28748.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000262",
+      "name": "Thymine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 170.2697,
+          "intensity": 0.09367045647378246
+        },
+        {
+          "center": 155.8961,
+          "intensity": 0.07534362803325981
+        },
+        {
+          "center": 141.8513,
+          "intensity": 0.3079925335143391
+        },
+        {
+          "center": 112.7034,
+          "intensity": 0.1005712992816336
+        },
+        {
+          "center": 13.9074,
+          "intensity": 0.33497369760733076
+        },
+        {
+          "center": -0.0005,
+          "intensity": 0.0874483850896544
+        }
+      ],
+      "source_files": [
+        "HMDB0000262_nmroned_1222_28755.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000271",
+      "name": "Sarcosine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 174.0976,
+          "intensity": 0.18144450968878448
+        },
+        {
+          "center": 53.6496,
+          "intensity": 0.38813857897827364
+        },
+        {
+          "center": 35.5496,
+          "intensity": 0.3352906635349383
+        },
+        {
+          "center": -0.0015,
+          "intensity": 0.09512624779800352
+        }
+      ],
+      "source_files": [
+        "HMDB0000271_nmroned_1224_28763.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000286",
+      "name": "Uridine diphosphate glucose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 168.9114,
+          "intensity": 0.033038192150125545
+        },
+        {
+          "center": 154.5444,
+          "intensity": 0.029800449319413242
+        },
+        {
+          "center": 144.3192,
+          "intensity": 0.06792652306065812
+        },
+        {
+          "center": 105.4013,
+          "intensity": 0.061957623012202104
+        },
+        {
+          "center": 98.2835,
+          "intensity": 0.036275934980837844
+        },
+        {
+          "center": 98.22,
+          "intensity": 0.03706885159244086
+        },
+        {
+          "center": 91.1302,
+          "intensity": 0.06074622263336417
+        },
+        {
+          "center": 85.9977,
+          "intensity": 0.037487335359675786
+        },
+        {
+          "center": 85.9074,
+          "intensity": 0.038015946434077796
+        },
+        {
+          "center": 76.4531,
+          "intensity": 0.08178053830227744
+        },
+        {
+          "center": 75.6022,
+          "intensity": 0.07109818950707018
+        },
+        {
+          "center": 75.5167,
+          "intensity": 0.08017267961763799
+        },
+        {
+          "center": 74.3616,
+          "intensity": 0.03772961543544337
+        },
+        {
+          "center": 74.2771,
+          "intensity": 0.03770758997400996
+        },
+        {
+          "center": 72.3762,
+          "intensity": 0.07213338619444078
+        },
+        {
+          "center": 71.942,
+          "intensity": 0.06508523853574733
+        },
+        {
+          "center": 67.674,
+          "intensity": 0.036892647900973526
+        },
+        {
+          "center": 67.623,
+          "intensity": 0.032531606537156955
+        },
+        {
+          "center": 63.0866,
+          "intensity": 0.05079071406545967
+        },
+        {
+          "center": 60.1365,
+          "intensity": 0.00993348310647108
+        },
+        {
+          "center": 19.5085,
+          "intensity": 0.013149200475749967
+        },
+        {
+          "center": 0.0019,
+          "intensity": 0.00867803180476631
+        }
+      ],
+      "source_files": [
+        "HMDB0000286_nmroned_5217_2733953.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000294",
+      "name": "Urea",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 165.4828,
+          "intensity": 0.2952340784479123
+        },
+        {
+          "center": 21.7395,
+          "intensity": 0.30409110080134966
+        },
+        {
+          "center": 0.0,
+          "intensity": 0.40067482075073807
+        }
+      ],
+      "source_files": [
+        "HMDB0000294_nmroned_1227_28777.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000296",
+      "name": "Uridine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 168.9194,
+          "intensity": 0.06099333354396386
+        },
+        {
+          "center": 154.3839,
+          "intensity": 0.054469053110486235
+        },
+        {
+          "center": 144.4789,
+          "intensity": 0.1294587848725159
+        },
+        {
+          "center": 104.9414,
+          "intensity": 0.10852737670215792
+        },
+        {
+          "center": 92.0606,
+          "intensity": 0.10641053995134435
+        },
+        {
+          "center": 86.912,
+          "intensity": 0.13890556380525104
+        },
+        {
+          "center": 76.3462,
+          "intensity": 0.15347066443398313
+        },
+        {
+          "center": 72.1657,
+          "intensity": 0.13445072825503143
+        },
+        {
+          "center": 63.5327,
+          "intensity": 0.10260339325771699
+        },
+        {
+          "center": 0.0012,
+          "intensity": 0.01071056206754921
+        }
+      ],
+      "source_files": [
+        "HMDB0000296_nmroned_1228_28781.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000300",
+      "name": "Uracil",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 170.2281,
+          "intensity": 0.06985573272589218
+        },
+        {
+          "center": 155.9333,
+          "intensity": 0.0580865603644647
+        },
+        {
+          "center": 146.3155,
+          "intensity": 0.3675018982536067
+        },
+        {
+          "center": 103.7236,
+          "intensity": 0.39597570235383445
+        },
+        {
+          "center": -0.0003,
+          "intensity": 0.10858010630220197
+        }
+      ],
+      "source_files": [
+        "HMDB0000300_nmroned_1229_28785.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000440",
+      "name": "3-Hydroxyphenylacetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 183.3947,
+          "intensity": 0.030358874878758487
+        },
+        {
+          "center": 158.2277,
+          "intensity": 0.04684772065955384
+        },
+        {
+          "center": 141.8219,
+          "intensity": 0.04209505334626576
+        },
+        {
+          "center": 132.6238,
+          "intensity": 0.167992240543162
+        },
+        {
+          "center": 124.0494,
+          "intensity": 0.16964112512124152
+        },
+        {
+          "center": 118.7434,
+          "intensity": 0.16100872938894278
+        },
+        {
+          "center": 116.0938,
+          "intensity": 0.1842870999030068
+        },
+        {
+          "center": 47.0149,
+          "intensity": 0.18157129000969932
+        },
+        {
+          "center": -0.002,
+          "intensity": 0.016197866149369543
+        }
+      ],
+      "source_files": [
+        "HMDB0000440_nmroned_1231_28793.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000448",
+      "name": "Adipic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 186.3525,
+          "intensity": 0.07203287406333092
+        },
+        {
+          "center": 40.0752,
+          "intensity": 0.45927000241721055
+        },
+        {
+          "center": 28.5193,
+          "intensity": 0.45419386028523084
+        },
+        {
+          "center": 0.0012,
+          "intensity": 0.014503263234227702
+        }
+      ],
+      "source_files": [
+        "HMDB0000448_nmroned_1232_28797.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000462",
+      "name": "Allantoin",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 178.9815,
+          "intensity": 0.15205011389521642
+        },
+        {
+          "center": 162.5229,
+          "intensity": 0.18251708428246016
+        },
+        {
+          "center": 66.0823,
+          "intensity": 0.5410022779043281
+        },
+        {
+          "center": -0.0013,
+          "intensity": 0.12443052391799546
+        }
+      ],
+      "source_files": [
+        "HMDB0000462_nmroned_1233_28800.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000479",
+      "name": "3-Methylhistidine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.1743,
+          "intensity": 0.07955742887249737
+        },
+        {
+          "center": 141.2149,
+          "intensity": 0.15110642781875658
+        },
+        {
+          "center": 130.0011,
+          "intensity": 0.07017913593256059
+        },
+        {
+          "center": 127.0975,
+          "intensity": 0.16227608008429925
+        },
+        {
+          "center": 56.232,
+          "intensity": 0.19304531085353002
+        },
+        {
+          "center": 34.451,
+          "intensity": 0.1216016859852476
+        },
+        {
+          "center": 27.6764,
+          "intensity": 0.20021074815595363
+        },
+        {
+          "center": -0.0007,
+          "intensity": 0.022023182297154897
+        }
+      ],
+      "source_files": [
+        "HMDB0000479_nmroned_1234_28804.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000517",
+      "name": "L-Arginine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.1024,
+          "intensity": 0.08473557692307691
+        },
+        {
+          "center": 159.6687,
+          "intensity": 0.06887019230769231
+        },
+        {
+          "center": 57.2075,
+          "intensity": 0.17127403846153846
+        },
+        {
+          "center": 57.0061,
+          "intensity": 0.014423076923076922
+        },
+        {
+          "center": 43.3067,
+          "intensity": 0.18725961538461539
+        },
+        {
+          "center": 30.3451,
+          "intensity": 0.2283653846153846
+        },
+        {
+          "center": 26.5736,
+          "intensity": 0.22451923076923075
+        },
+        {
+          "center": 0.0016,
+          "intensity": 0.020552884615384615
+        }
+      ],
+      "source_files": [
+        "HMDB0000517_nmroned_1236_28812.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000538",
+      "name": "Adenosine triphosphate",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 158.3327,
+          "intensity": 0.06288708909004287
+        },
+        {
+          "center": 155.5363,
+          "intensity": 0.11182195603348533
+        },
+        {
+          "center": 151.797,
+          "intensity": 0.041992785680255905
+        },
+        {
+          "center": 142.6569,
+          "intensity": 0.11209419451439459
+        },
+        {
+          "center": 121.3409,
+          "intensity": 0.03811338732729871
+        },
+        {
+          "center": 89.4474,
+          "intensity": 0.10685360375689103
+        },
+        {
+          "center": 86.6797,
+          "intensity": 0.0807867692098278
+        },
+        {
+          "center": 86.5988,
+          "intensity": 0.07520588035118764
+        },
+        {
+          "center": 76.9897,
+          "intensity": 0.12931327843190635
+        },
+        {
+          "center": 72.9734,
+          "intensity": 0.12808820526781461
+        },
+        {
+          "center": 67.7818,
+          "intensity": 0.091063771864153
+        },
+        {
+          "center": 0.0008,
+          "intensity": 0.021779078472742124
+        }
+      ],
+      "source_files": [
+        "HMDB0000538_nmroned_1237_28816.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000562",
+      "name": "Creatinine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 191.5967,
+          "intensity": 0.11547303271441202
+        },
+        {
+          "center": 172.0024,
+          "intensity": 0.0985558502799882
+        },
+        {
+          "center": 59.1148,
+          "intensity": 0.4781609195402299
+        },
+        {
+          "center": 32.8814,
+          "intensity": 0.27763041556145
+        },
+        {
+          "center": -0.0038,
+          "intensity": 0.030179781903919834
+        }
+      ],
+      "source_files": [
+        "HMDB0000562_nmroned_1239_28824.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000574",
+      "name": "L-Cysteine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 175.3863,
+          "intensity": 0.07353760445682452
+        },
+        {
+          "center": 58.7987,
+          "intensity": 0.35320334261838443
+        },
+        {
+          "center": 27.7968,
+          "intensity": 0.5292479108635098
+        },
+        {
+          "center": -0.0013,
+          "intensity": 0.044011142061281344
+        }
+      ],
+      "source_files": [
+        "HMDB0000574_nmroned_1241_28832.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000630",
+      "name": "Cytosine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 170.1551,
+          "intensity": 0.10443349753694581
+        },
+        {
+          "center": 162.0191,
+          "intensity": 0.089064039408867
+        },
+        {
+          "center": 145.9901,
+          "intensity": 0.35665024630541875
+        },
+        {
+          "center": 97.8331,
+          "intensity": 0.37438423645320196
+        },
+        {
+          "center": -0.0033,
+          "intensity": 0.0754679802955665
+        }
+      ],
+      "source_files": [
+        "HMDB0000630_nmroned_1243_28840.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000641",
+      "name": "L-Glutamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 180.4321,
+          "intensity": 0.06694970607446113
+        },
+        {
+          "center": 176.8099,
+          "intensity": 0.10973220117570215
+        },
+        {
+          "center": 57.0468,
+          "intensity": 0.23318092749836705
+        },
+        {
+          "center": 33.61,
+          "intensity": 0.24624428478118876
+        },
+        {
+          "center": 29.0546,
+          "intensity": 0.310254735467015
+        },
+        {
+          "center": 0.0016,
+          "intensity": 0.03363814500326584
+        }
+      ],
+      "source_files": [
+        "HMDB0000641_nmroned_1244_28844.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000660",
+      "name": "D-Fructose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 104.2204,
+          "intensity": 0.015684697365775185
+        },
+        {
+          "center": 100.7938,
+          "intensity": 0.05221529593136269
+        },
+        {
+          "center": 84.8088,
+          "intensity": 0.009316978349755345
+        },
+        {
+          "center": 84.0338,
+          "intensity": 0.010322407668074268
+        },
+        {
+          "center": 83.3748,
+          "intensity": 0.04531134794557276
+        },
+        {
+          "center": 78.8666,
+          "intensity": 0.011662980092499498
+        },
+        {
+          "center": 78.2361,
+          "intensity": 0.03773711374757021
+        },
+        {
+          "center": 77.2509,
+          "intensity": 0.03760305650512769
+        },
+        {
+          "center": 72.9787,
+          "intensity": 0.007641262819223808
+        },
+        {
+          "center": 72.4813,
+          "intensity": 0.12547757892620148
+        },
+        {
+          "center": 71.9666,
+          "intensity": 0.1273543803203968
+        },
+        {
+          "center": 70.3909,
+          "intensity": 0.11421677056102955
+        },
+        {
+          "center": 66.7105,
+          "intensity": 0.12145586165292581
+        },
+        {
+          "center": 66.052,
+          "intensity": 0.12581272203230778
+        },
+        {
+          "center": 65.7301,
+          "intensity": 0.011126751122729405
+        },
+        {
+          "center": 65.5273,
+          "intensity": 0.03954688652054428
+        },
+        {
+          "center": 65.1194,
+          "intensity": 0.044976204839466453
+        },
+        {
+          "center": 63.8744,
+          "intensity": 0.016422012199209062
+        },
+        {
+          "center": 57.0136,
+          "intensity": 0.01045646491051679
+        },
+        {
+          "center": 21.7363,
+          "intensity": 0.010590522152959313
+        },
+        {
+          "center": 17.6398,
+          "intensity": 0.007775320061666331
+        },
+        {
+          "center": 0.0007,
+          "intensity": 0.017293384275085463
+        }
+      ],
+      "source_files": [
+        "HMDB0000660_nmroned_1246_28853.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000669",
+      "name": "ortho-Hydroxyphenylacetic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 183.5752,
+          "intensity": 0.03295212250436131
+        },
+        {
+          "center": 156.9803,
+          "intensity": 0.03983330102733088
+        },
+        {
+          "center": 133.8251,
+          "intensity": 0.17280480713316534
+        },
+        {
+          "center": 130.9332,
+          "intensity": 0.18210893584027912
+        },
+        {
+          "center": 127.0232,
+          "intensity": 0.03750726885055244
+        },
+        {
+          "center": 123.3963,
+          "intensity": 0.18414421399496028
+        },
+        {
+          "center": 118.8787,
+          "intensity": 0.1603023841829812
+        },
+        {
+          "center": 42.7012,
+          "intensity": 0.17522775731730955
+        },
+        {
+          "center": -0.0002,
+          "intensity": 0.015119209149059896
+        }
+      ],
+      "source_files": [
+        "HMDB0000669_nmroned_1248_28860.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000670",
+      "name": "Homo-L-arginine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.4506,
+          "intensity": 0.05195061728395062
+        },
+        {
+          "center": 159.6106,
+          "intensity": 0.04661728395061728
+        },
+        {
+          "center": 57.4931,
+          "intensity": 0.15674074074074074
+        },
+        {
+          "center": 43.5052,
+          "intensity": 0.17609876543209874
+        },
+        {
+          "center": 32.7407,
+          "intensity": 0.18538271604938272
+        },
+        {
+          "center": 30.202,
+          "intensity": 0.18765432098765433
+        },
+        {
+          "center": 24.1824,
+          "intensity": 0.1805432098765432
+        },
+        {
+          "center": -0.0008,
+          "intensity": 0.015012345679012346
+        }
+      ],
+      "source_files": [
+        "HMDB0000670_nmroned_1250_28868.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000687",
+      "name": "L-Leucine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 178.2327,
+          "intensity": 0.054445057979017115
+        },
+        {
+          "center": 56.329,
+          "intensity": 0.13804527885146328
+        },
+        {
+          "center": 42.5738,
+          "intensity": 0.19911651021535065
+        },
+        {
+          "center": 26.8258,
+          "intensity": 0.1913859745996687
+        },
+        {
+          "center": 24.6925,
+          "intensity": 0.2098288238542242
+        },
+        {
+          "center": 23.5963,
+          "intensity": 0.1918277194919934
+        },
+        {
+          "center": 0.0003,
+          "intensity": 0.015350635008282716
+        }
+      ],
+      "source_files": [
+        "HMDB0000687_nmroned_1251_28872.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000691",
+      "name": "Malonic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 179.9144,
+          "intensity": 0.2709190672153635
+        },
+        {
+          "center": 50.276,
+          "intensity": 0.6515775034293553
+        },
+        {
+          "center": -0.0022,
+          "intensity": 0.0775034293552812
+        }
+      ],
+      "source_files": [
+        "HMDB0000691_nmroned_1253_28880.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000696",
+      "name": "L-Methionine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.9599,
+          "intensity": 0.087434458651458
+        },
+        {
+          "center": 56.8113,
+          "intensity": 0.21157207248643178
+        },
+        {
+          "center": 32.5298,
+          "intensity": 0.251678778401251
+        },
+        {
+          "center": 31.5399,
+          "intensity": 0.2552663048477601
+        },
+        {
+          "center": 16.6356,
+          "intensity": 0.16815380369791189
+        },
+        {
+          "center": -0.0006,
+          "intensity": 0.025894581915187193
+        }
+      ],
+      "source_files": [
+        "HMDB0000696_nmroned_1254_28884.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000699",
+      "name": "1-Methylnicotinamide",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 168.5702,
+          "intensity": 0.06978146194423512
+        },
+        {
+          "center": 149.9128,
+          "intensity": 0.10926902788244161
+        },
+        {
+          "center": 147.7257,
+          "intensity": 0.09012810851544839
+        },
+        {
+          "center": 146.2543,
+          "intensity": 0.24204973624717407
+        },
+        {
+          "center": 136.2678,
+          "intensity": 0.07279577995478524
+        },
+        {
+          "center": 130.7506,
+          "intensity": 0.2863602110022608
+        },
+        {
+          "center": 51.2442,
+          "intensity": 0.0902788244159759
+        },
+        {
+          "center": 0.0004,
+          "intensity": 0.03933685003767898
+        }
+      ],
+      "source_files": [
+        "HMDB0000699_nmroned_1256_28892.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000714",
+      "name": "Hippuric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 179.3824,
+          "intensity": 0.03973550480622053
+        },
+        {
+          "center": 173.1615,
+          "intensity": 0.03489867140145717
+        },
+        {
+          "center": 136.1646,
+          "intensity": 0.031163901304108243
+        },
+        {
+          "center": 134.8089,
+          "intensity": 0.1642686585440519
+        },
+        {
+          "center": 131.4453,
+          "intensity": 0.28561807383824156
+        },
+        {
+          "center": 129.8006,
+          "intensity": 0.2984142533521092
+        },
+        {
+          "center": 46.5846,
+          "intensity": 0.10255311332884344
+        },
+        {
+          "center": 0.001,
+          "intensity": 0.04334782342496785
+        }
+      ],
+      "source_files": [
+        "HMDB0000714_nmroned_1258_28901.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000718",
+      "name": "Isovaleric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 186.0635,
+          "intensity": 0.03300670448684889
+        },
+        {
+          "center": 49.8738,
+          "intensity": 0.2503867973182053
+        },
+        {
+          "center": 28.7799,
+          "intensity": 0.20190820010314595
+        },
+        {
+          "center": 24.5802,
+          "intensity": 0.4899432697266632
+        },
+        {
+          "center": -0.0001,
+          "intensity": 0.024755028365136666
+        }
+      ],
+      "source_files": [
+        "HMDB0000718_nmroned_1260_28910.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000719",
+      "name": "L-Homoserine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.1475,
+          "intensity": 0.07371467483827034
+        },
+        {
+          "center": 61.4418,
+          "intensity": 0.3176710929519918
+        },
+        {
+          "center": 56.2458,
+          "intensity": 0.2531494722505958
+        },
+        {
+          "center": 35.0053,
+          "intensity": 0.32345931222335716
+        },
+        {
+          "center": -0.0017,
+          "intensity": 0.032005447735784814
+        }
+      ],
+      "source_files": [
+        "HMDB0000719_nmroned_1261_28914.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000725",
+      "name": "4-Hydroxyproline",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.9262,
+          "intensity": 0.07342959397753919
+        },
+        {
+          "center": 72.8008,
+          "intensity": 0.23974659591097947
+        },
+        {
+          "center": 62.6225,
+          "intensity": 0.19692295034760787
+        },
+        {
+          "center": 55.749,
+          "intensity": 0.2211115224813855
+        },
+        {
+          "center": 40.1234,
+          "intensity": 0.24776831626146692
+        },
+        {
+          "center": -0.0037,
+          "intensity": 0.021021021021021023
+        }
+      ],
+      "source_files": [
+        "HMDB0000725_nmroned_1263_28922.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000729",
+      "name": "alpha-Hydroxyisobutyric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 186.6978,
+          "intensity": 0.08752556237218814
+        },
+        {
+          "center": 76.4573,
+          "intensity": 0.1067484662576687
+        },
+        {
+          "center": 29.4513,
+          "intensity": 0.7770961145194274
+        },
+        {
+          "center": 0.0015,
+          "intensity": 0.028629856850715747
+        }
+      ],
+      "source_files": [
+        "HMDB0000729_nmroned_1264_28926.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000759",
+      "name": "Glycylleucine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 182.4036,
+          "intensity": 0.05208333333333333
+        },
+        {
+          "center": 56.9005,
+          "intensity": 0.13316993464052287
+        },
+        {
+          "center": 43.7496,
+          "intensity": 0.09712009803921569
+        },
+        {
+          "center": 43.2382,
+          "intensity": 0.13654003267973855
+        },
+        {
+          "center": 27.2608,
+          "intensity": 0.18801062091503268
+        },
+        {
+          "center": 25.0268,
+          "intensity": 0.1940359477124183
+        },
+        {
+          "center": 23.4611,
+          "intensity": 0.15757761437908496
+        },
+        {
+          "center": -0.0004,
+          "intensity": 0.04146241830065359
+        }
+      ],
+      "source_files": [
+        "HMDB0000759_nmroned_1269_28948.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000766",
+      "name": "N-Acetyl-L-alanine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 182.9299,
+          "intensity": 0.07076486697965571
+        },
+        {
+          "center": 175.9917,
+          "intensity": 0.09306533646322379
+        },
+        {
+          "center": 53.7027,
+          "intensity": 0.2306827073552426
+        },
+        {
+          "center": 53.6012,
+          "intensity": 0.06538536776212832
+        },
+        {
+          "center": 24.6303,
+          "intensity": 0.14079616588419405
+        },
+        {
+          "center": 24.5808,
+          "intensity": 0.041862284820031306
+        },
+        {
+          "center": 20.1007,
+          "intensity": 0.24075704225352113
+        },
+        {
+          "center": 20.062,
+          "intensity": 0.08025234741784038
+        },
+        {
+          "center": 0.0004,
+          "intensity": 0.03643388106416276
+        }
+      ],
+      "source_files": [
+        "HMDB0000766_nmroned_1270_28952.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000812",
+      "name": "N-Acetyl-L-aspartic acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 181.5558,
+          "intensity": 0.0735012520253351
+        },
+        {
+          "center": 181.3632,
+          "intensity": 0.06539991162174105
+        },
+        {
+          "center": 176.1905,
+          "intensity": 0.06819855648843717
+        },
+        {
+          "center": 55.972,
+          "intensity": 0.2711739578730299
+        },
+        {
+          "center": 55.8772,
+          "intensity": 0.03814994844601561
+        },
+        {
+          "center": 42.3769,
+          "intensity": 0.2798644866696126
+        },
+        {
+          "center": 24.7335,
+          "intensity": 0.1785240830755634
+        },
+        {
+          "center": -0.0001,
+          "intensity": 0.025187803800265134
+        }
+      ],
+      "source_files": [
+        "HMDB0000812_nmroned_1272_28961.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000819",
+      "name": "Normetanephrine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 150.3644,
+          "intensity": 0.040578281583702976
+        },
+        {
+          "center": 147.8687,
+          "intensity": 0.0442746837522589
+        },
+        {
+          "center": 134.8683,
+          "intensity": 0.055692459339576145
+        },
+        {
+          "center": 121.8085,
+          "intensity": 0.1536881879415147
+        },
+        {
+          "center": 118.4384,
+          "intensity": 0.14588467225234106
+        },
+        {
+          "center": 113.0525,
+          "intensity": 0.1186955807458518
+        },
+        {
+          "center": 72.3395,
+          "intensity": 0.14843108263512403
+        },
+        {
+          "center": 58.726,
+          "intensity": 0.12173484475110892
+        },
+        {
+          "center": 48.2142,
+          "intensity": 0.15607031378347297
+        },
+        {
+          "center": 0.0004,
+          "intensity": 0.014949893215048464
+        }
+      ],
+      "source_files": [
+        "HMDB0000819_nmroned_1274_28970.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000821",
+      "name": "Phenylacetylglycine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 179.2566,
+          "intensity": 0.02590938098276962
+        },
+        {
+          "center": 177.1931,
+          "intensity": 0.035609444798978936
+        },
+        {
+          "center": 137.6341,
+          "intensity": 0.03407785577536694
+        },
+        {
+          "center": 131.9777,
+          "intensity": 0.2373962986598596
+        },
+        {
+          "center": 131.5927,
+          "intensity": 0.2425015954052329
+        },
+        {
+          "center": 129.9612,
+          "intensity": 0.14128908742820676
+        },
+        {
+          "center": 46.2356,
+          "intensity": 0.1379706445437141
+        },
+        {
+          "center": 44.9355,
+          "intensity": 0.1452456924058711
+        }
+      ],
+      "source_files": [
+        "HMDB0000821_nmroned_1275_28974.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000870",
+      "name": "Histamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 138.7649,
+          "intensity": 0.18115279048490396
+        },
+        {
+          "center": 135.2899,
+          "intensity": 0.04117108874656908
+        },
+        {
+          "center": 119.1185,
+          "intensity": 0.1991460811222934
+        },
+        {
+          "center": 41.8912,
+          "intensity": 0.2596828301311376
+        },
+        {
+          "center": 26.8972,
+          "intensity": 0.28972247636474535
+        },
+        {
+          "center": 0.0003,
+          "intensity": 0.029124733150350718
+        }
+      ],
+      "source_files": [
+        "HMDB0000870_nmroned_1278_28988.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000883",
+      "name": "L-Valine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 176.9099,
+          "intensity": 0.06442461270397963
+        },
+        {
+          "center": 63.2555,
+          "intensity": 0.1588946845226793
+        },
+        {
+          "center": 31.7802,
+          "intensity": 0.2488188448693749
+        },
+        {
+          "center": 20.6182,
+          "intensity": 0.25870368922496123
+        },
+        {
+          "center": 19.3075,
+          "intensity": 0.25023734795769065
+        },
+        {
+          "center": -0.0014,
+          "intensity": 0.01892082072131441
+        }
+      ],
+      "source_files": [
+        "HMDB0000883_nmroned_1279_28992.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000904",
+      "name": "Citrulline",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.2982,
+          "intensity": 0.09001566728386269
+        },
+        {
+          "center": 164.2404,
+          "intensity": 0.0716422162085173
+        },
+        {
+          "center": 57.403,
+          "intensity": 0.21364477994587663
+        },
+        {
+          "center": 42.09,
+          "intensity": 0.09300669420310496
+        },
+        {
+          "center": 30.52,
+          "intensity": 0.2706167212647771
+        },
+        {
+          "center": 27.6519,
+          "intensity": 0.23743056544651758
+        },
+        {
+          "center": 0.0002,
+          "intensity": 0.02364335564734368
+        }
+      ],
+      "source_files": [
+        "HMDB0000904_nmroned_1281_29001.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000905",
+      "name": "Deoxyadenosine monophosphate",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 158.2727,
+          "intensity": 0.05455246913580247
+        },
+        {
+          "center": 155.3583,
+          "intensity": 0.11751543209876544
+        },
+        {
+          "center": 151.337,
+          "intensity": 0.042052469135802475
+        },
+        {
+          "center": 142.8246,
+          "intensity": 0.11604938271604938
+        },
+        {
+          "center": 121.3114,
+          "intensity": 0.034645061728395064
+        },
+        {
+          "center": 89.0938,
+          "intensity": 0.0746141975308642
+        },
+        {
+          "center": 89.0103,
+          "intensity": 0.07253086419753087
+        },
+        {
+          "center": 86.2751,
+          "intensity": 0.11944444444444445
+        },
+        {
+          "center": 74.1734,
+          "intensity": 0.14660493827160495
+        },
+        {
+          "center": 66.5665,
+          "intensity": 0.07307098765432099
+        },
+        {
+          "center": 41.8504,
+          "intensity": 0.12353395061728396
+        },
+        {
+          "center": 0.0009,
+          "intensity": 0.025385802469135806
+        }
+      ],
+      "source_files": [
+        "HMDB0000905_nmroned_1282_29005.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000906",
+      "name": "Trimethylamine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 47.4597,
+          "intensity": 0.9392465252377469
+        },
+        {
+          "center": -0.0023,
+          "intensity": 0.0607534747622531
+        }
+      ],
+      "source_files": [
+        "HMDB0000906_nmroned_1284_29013.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000925",
+      "name": "Trimethylamine N-oxide",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 62.2278,
+          "intensity": 0.9683995922528033
+        },
+        {
+          "center": -0.0009,
+          "intensity": 0.03160040774719674
+        }
+      ],
+      "source_files": [
+        "HMDB0000925_nmroned_1286_29022.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000926",
+      "name": "Pyridine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 151.0855,
+          "intensity": 0.34027205276174777
+        },
+        {
+          "center": 140.5396,
+          "intensity": 0.2254740313272877
+        },
+        {
+          "center": 127.1835,
+          "intensity": 0.39159109645507006
+        },
+        {
+          "center": -0.0002,
+          "intensity": 0.04266281945589447
+        }
+      ],
+      "source_files": [
+        "HMDB0000926_nmroned_1287_29026.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000929",
+      "name": "L-Tryptophan",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 177.1588,
+          "intensity": 0.054550292708887706
+        },
+        {
+          "center": 139.1254,
+          "intensity": 0.036987759446514105
+        },
+        {
+          "center": 129.3613,
+          "intensity": 0.03552421500798297
+        },
+        {
+          "center": 127.8449,
+          "intensity": 0.09446514103246408
+        },
+        {
+          "center": 124.7783,
+          "intensity": 0.13038850452368284
+        },
+        {
+          "center": 122.1202,
+          "intensity": 0.1290580095795636
+        },
+        {
+          "center": 121.1167,
+          "intensity": 0.13038850452368284
+        },
+        {
+          "center": 114.6624,
+          "intensity": 0.12107503991484832
+        },
+        {
+          "center": 110.3164,
+          "intensity": 0.03951569984034061
+        },
+        {
+          "center": 57.9298,
+          "intensity": 0.1045769026077701
+        },
+        {
+          "center": 29.1467,
+          "intensity": 0.11242682277807343
+        },
+        {
+          "center": -0.0004,
+          "intensity": 0.011043108036189462
+        }
+      ],
+      "source_files": [
+        "HMDB0000929_nmroned_1288_29030.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0000975",
+      "name": "Trehalose",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 95.9298,
+          "intensity": 0.15809648153727696
+        },
+        {
+          "center": 75.3229,
+          "intensity": 0.16559539352549293
+        },
+        {
+          "center": 74.8636,
+          "intensity": 0.179856717217368
+        },
+        {
+          "center": 73.8,
+          "intensity": 0.180794081215895
+        },
+        {
+          "center": 72.4582,
+          "intensity": 0.17249171437179872
+        },
+        {
+          "center": 63.303,
+          "intensity": 0.13544909778715142
+        },
+        {
+          "center": 0.0001,
+          "intensity": 0.0077165143450169055
+        }
+      ],
+      "source_files": [
+        "HMDB0000975_nmroned_1289_29035.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0001366",
+      "name": "Purine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 157.9298,
+          "intensity": 0.024556868537666175
+        },
+        {
+          "center": 154.2605,
+          "intensity": 0.35081240768094535
+        },
+        {
+          "center": 150.3516,
+          "intensity": 0.2917282127031019
+        },
+        {
+          "center": 147.295,
+          "intensity": 0.2522156573116691
+        },
+        {
+          "center": 131.1423,
+          "intensity": 0.029726735598227475
+        },
+        {
+          "center": 0.0005,
+          "intensity": 0.050960118168389947
+        }
+      ],
+      "source_files": [
+        "HMDB0001366_nmroned_1295_29058.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0001401",
+      "name": "Glucose 6-phosphate",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 98.7945,
+          "intensity": 0.12773491256011008
+        },
+        {
+          "center": 94.9396,
+          "intensity": 0.07264237007715739
+        },
+        {
+          "center": 78.1186,
+          "intensity": 0.06452460841463979
+        },
+        {
+          "center": 78.0463,
+          "intensity": 0.17277689298470766
+        },
+        {
+          "center": 77.063,
+          "intensity": 0.11389606172591343
+        },
+        {
+          "center": 75.1271,
+          "intensity": 0.06690581850231163
+        },
+        {
+          "center": 74.3763,
+          "intensity": 0.06644194640731062
+        },
+        {
+          "center": 73.7718,
+          "intensity": 0.03551714007391028
+        },
+        {
+          "center": 73.701,
+          "intensity": 0.0372489292285807
+        },
+        {
+          "center": 71.8846,
+          "intensity": 0.16079353053051504
+        },
+        {
+          "center": 65.6173,
+          "intensity": 0.06198877429530098
+        },
+        {
+          "center": -0.0094,
+          "intensity": 0.019529015199542313
+        }
+      ],
+      "source_files": [
+        "HMDB0001401_nmroned_1296_29063.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0001406",
+      "name": "Niacinamide",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 173.4428,
+          "intensity": 0.04124735992048702
+        },
+        {
+          "center": 154.4969,
+          "intensity": 0.23605416821965464
+        },
+        {
+          "center": 150.3112,
+          "intensity": 0.2036277798484284
+        },
+        {
+          "center": 139.1301,
+          "intensity": 0.2196546154801839
+        },
+        {
+          "center": 132.0045,
+          "intensity": 0.05106224375698845
+        },
+        {
+          "center": 126.8837,
+          "intensity": 0.2196546154801839
+        },
+        {
+          "center": 0.0017,
+          "intensity": 0.0286992172940738
+        }
+      ],
+      "source_files": [
+        "HMDB0001406_nmroned_1299_29074.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0001414",
+      "name": "Putrescine",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 41.7089,
+          "intensity": 0.43319838056680166
+        },
+        {
+          "center": 26.6287,
+          "intensity": 0.5417846528281575
+        },
+        {
+          "center": -0.0007,
+          "intensity": 0.025016966605040835
+        }
+      ],
+      "source_files": [
+        "HMDB0001414_nmroned_1300_29079.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0001659",
+      "name": "Acetone",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 218.0914,
+          "intensity": 0.17639257294429708
+        },
+        {
+          "center": 32.9341,
+          "intensity": 0.629973474801061
+        },
+        {
+          "center": -0.0001,
+          "intensity": 0.19363395225464192
+        }
+      ],
+      "source_files": [
+        "HMDB0001659_nmroned_1304_29095.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0001906",
+      "name": "2-Aminoisobutyric acid",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 180.5923,
+          "intensity": 0.09542154393243445
+        },
+        {
+          "center": 61.0234,
+          "intensity": 0.12624092458141947
+        },
+        {
+          "center": 26.3177,
+          "intensity": 0.7359608830937917
+        },
+        {
+          "center": -0.0025,
+          "intensity": 0.04237664839235442
+        }
+      ],
+      "source_files": [
+        "HMDB0001906_nmroned_1305_29099.txt"
+      ]
+    },
+    {
+      "hmdb_id": "HMDB0304435",
+      "name": "NADP+",
+      "solubility": "water",
+      "signals": [
+        {
+          "center": 167.8844,
+          "intensity": 0.03250499223430219
+        },
+        {
+          "center": 158.1066,
+          "intensity": 0.030027364839878702
+        },
+        {
+          "center": 155.4081,
+          "intensity": 0.05010724058871385
+        },
+        {
+          "center": 151.6127,
+          "intensity": 0.024258560757340432
+        },
+        {
+          "center": 148.3953,
+          "intensity": 0.05339841727682863
+        },
+        {
+          "center": 144.955,
+          "intensity": 0.048960875674876114
+        },
+        {
+          "center": 142.89,
+          "intensity": 0.04910879372827453
+        },
+        {
+          "center": 142.3904,
+          "intensity": 0.05325049922343022
+        },
+        {
+          "center": 136.3162,
+          "intensity": 0.033355521041343095
+        },
+        {
+          "center": 131.3098,
+          "intensity": 0.05868648768582205
+        },
+        {
+          "center": 121.1888,
+          "intensity": 0.021300199689372086
+        },
+        {
+          "center": 102.6807,
+          "intensity": 0.05114266696250277
+        },
+        {
+          "center": 89.783,
+          "intensity": 0.03239405369425338
+        },
+        {
+          "center": 89.6992,
+          "intensity": 0.032652910287700614
+        },
+        {
+          "center": 89.2276,
+          "intensity": 0.02706900377191036
+        },
+        {
+          "center": 85.7277,
+          "intensity": 0.03757118556319799
+        },
+        {
+          "center": 85.6422,
+          "intensity": 0.035315435248872123
+        },
+        {
+          "center": 80.3257,
+          "intensity": 0.07026107536424821
+        },
+        {
+          "center": 78.7549,
+          "intensity": 0.03978995636417425
+        },
+        {
+          "center": 73.3538,
+          "intensity": 0.06608239035574291
+        },
+        {
+          "center": 72.7436,
+          "intensity": 0.06009170919310702
+        },
+        {
+          "center": 68.1673,
+          "intensity": 0.03553731232896975
+        },
+        {
+          "center": 67.5452,
+          "intensity": 0.03675763626950669
+        },
+        {
+          "center": 32.9345,
+          "intensity": 0.01020634568449079
+        },
+        {
+          "center": -0.0006,
+          "intensity": 0.010169366171141187
+        }
+      ],
+      "source_files": [
+        "HMDB0304435_nmroned_1210_28704.txt"
+      ]
+    }
+  ],
+  "standards": []
+}

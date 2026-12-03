@@ -1,0 +1,31 @@
+hmdb_id	name	anchor	shift_ppm	presence_prob	anchor_height_min	anchor_height_max
+HMDB0000023	(S)-3-Hydroxyisobutyric acid			0.1	829	1244
+HMDB0001857	1,3-Dimethyluric acid			0.1	17945	26917
+HMDB0002712	1,5-Anhydrosorbitol			0.1	18170	27255
+HMDB0000001	1-Methylhistidine			0.1	18957	28435
+HMDB0000392	2-Hydroxy-3-methylbutyric acid			0.1	41910	62865
+HMDB0000008	2-Hydroxybutyric acid			0.1	573	860
+HMDB0000407	3-Hydroxyisovaleric acid			0.1	1116	1674
+HMDB0000491	3-Methyl-2-oxovaleric acid			0.1	856	1283
+HMDB0000479	3-Methylhistidine			0.1	17864	26796
+HMDB0000511	Capric acid			0.1	26803	40204
+HMDB0000660	D-Fructose			0.1	10861	16292
+HMDB0001311	D-Lactic acid			0.1	17641	26462
+HMDB0000149	Ethanolamine			0.1	641	961
+HMDB0000134	Fumaric acid			0.1	95	143
+HMDB0000107	Galactitol			0.1	17864	26796
+HMDB0000086	Glycerophosphocholine			0.1	19870	29805
+HMDB0000115	Glycolic acid			0.1	12682	19024
+HMDB0000870	Histamine			0.1	17946	26919
+HMDB0000157	Hypoxanthine			0.1	128	192
+HMDB0000718	Isovaleric acid			0.1	476	715
+HMDB0000201	L-Acetylcarnitine			0.1	6562	9843
+HMDB0000691	Malonic acid			0.1	776	1164
+HMDB0000202	Methylmalonic acid			0.1	2940	4410
+HMDB0001844	Methylsuccinic acid			0.1	574	861
+HMDB0000223	Oxalacetic acid			0.1	1865	2797
+HMDB0000208	Oxoglutaric acid			0.1	3364	5046
+HMDB0000237	Propionic acid			1	914	1372
+HMDB0001414	Putrescine			0.1	423	634
+HMDB0000943	Threonic acid			0.1	5920	8880
+HMDB0000072	cis-Aconitic acid			0.1	26590	39885

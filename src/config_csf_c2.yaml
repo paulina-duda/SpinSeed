@@ -1,0 +1,192 @@
+# Pinned configuration for the csf_c2 dataset, 2026-10-12.
+# A copy of config_csf_c1.yaml with six settings changed and nothing else:
+# num_spectra, seed_rng, hdf5_output_path, shift_random, intra_signal_shift_range
+# and input_profiles_tsv. Its sha256 is recorded in the dataset manifest.
+# config.yaml
+
+num_spectra: 12500           # csf_c2: 250 per water library entry
+seed_rng: 42                 # pinned for csf_c2
+output_format: "hdf5"    # sqlite or hdf5
+
+sqlite_db_path: "${SPINFORGE_DATA_ROOT}/outputs/csf_001.db"
+hdf5_output_path: "${SPINFORGE_DATA_ROOT}/outputs/csf_c2_12500_seed42/csf_c2_12500_seed42.h5"
+
+ppm_min: -1.0
+ppm_max: 11.0
+n_points: 30000
+full_ppm_min: -1.0
+full_ppm_max: 11.0
+full_n_points: 30000
+auto_adjust_n_points: true
+freq_mhz: 500.2423461256
+# Optional: save only a ppm slice (set to null to disable).
+# Keep this wider than ppm_min/ppm_max: reference scaling slides the whole axis
+# by up to a few bins, so a window pinned to the generated range crops a
+# different number of edge points per spectrum and the saved arrays come out
+# unequal in length.
+save_ppm_min: -2
+save_ppm_max: 12
+
+# Optional ASLS correction applied to the final spectrum right before HDF5 save
+baseline_correct_before_save: false
+baseline_fit_lam: 1.0e7
+baseline_fit_p: 0.005
+baseline_fit_iter: 10
+plot_last_spectrum: false
+
+gamma_range: [0.00018, 0.00034]  # slightly more resolved, narrower Lorentz range
+sigma_range: [0.00128, 0.00155]   # slightly more resolved, narrower Gauss range
+
+# Shifts in csf_c2 are augmentation for robustness, not a measured distribution.
+# - Library positions are those of csf_c1: SpinBase plus the manual targets and
+#   the csf_list shifts, constant across the dataset. No offset table is added.
+# - Every signal, as a whole multiplet, draws U(-shift_random, +shift_random) per
+#   spectrum. That one draw stands in for both library-position error and
+#   sample-to-sample variation; the generator cannot draw them separately.
+# - The standard draws from the same range and the axis is then moved onto its
+#   peak, so every line also carries a shift common to its spectrum. Against the
+#   TSP line centre a signal deviates by the difference of the two draws:
+#   triangular on +-6 mppm, 82.6% within +-3.5 mppm by calculation.
+# - No draw per line: the lines of a multiplet keep their library spacing.
+#   csf_c1 used shift_random 0.001 and +-0.00005 per line.
+shift_random: 0.003
+intra_signal_shift_range: [0.0, 0.0]
+noise_level: 0.00005
+noise_colored_strength: 0.5   # 0=no colored noise, 1=only colored
+noise_colored_window: 31      # odd window size for low-pass colored noise
+partial_phase_chance: 0.0
+max_phase_degs: 0.0
+phase_distortion_spectrum_prob: 0.0
+# Three-tier phase distortion profile:
+# very_mild = barely visible, frequent
+# normal = visible but still typical
+# strong = rare and clearly stronger
+phase_distortion_very_mild_spectrum_prob: 0.20
+phase_distortion_mild_spectrum_prob: 0.0
+phase_distortion_normal_spectrum_prob: 0.10
+phase_distortion_strong_spectrum_prob: 0.006
+very_mild_partial_phase_chance: 0.03
+very_mild_max_phase_degs: 1.2
+very_mild_signal_phase_chance: 0.06
+very_mild_signal_phase0_range: [-1.2, 1.2]
+very_mild_signal_phase1_range: [-3.0, 3.0]
+very_mild_global_phase0_range: [-0.6, 0.6]
+very_mild_global_phase1_range: [-1.5, 1.5]
+mild_partial_phase_chance: 0.0
+mild_max_phase_degs: 0.0
+mild_signal_phase_chance: 0.0
+mild_signal_phase0_range: [0.0, 0.0]
+mild_signal_phase1_range: [0.0, 0.0]
+mild_global_phase0_range: [0.0, 0.0]
+mild_global_phase1_range: [0.0, 0.0]
+normal_partial_phase_chance: 0.12
+normal_max_phase_degs: 5.5
+normal_signal_phase_chance: 0.26
+normal_signal_phase0_range: [-9.0, 9.0]
+normal_signal_phase1_range: [-28.0, 28.0]
+normal_global_phase0_range: [-3.5, 3.5]
+normal_global_phase1_range: [-10.0, 10.0]
+strong_partial_phase_chance: 0.10
+strong_max_phase_degs: 5.5
+strong_signal_phase_chance: 0.24
+strong_signal_phase0_range: [-9.0, 9.0]
+strong_signal_phase1_range: [-28.0, 28.0]
+strong_global_phase0_range: [-3.5, 3.5]
+strong_global_phase1_range: [-10.0, 10.0]
+# Local phase distortion per signal after summing its subpeaks.
+# phi0 = zero-order phase [deg], phi1 = first-order phase [deg over full spectral width].
+signal_phase_chance: 0.3
+signal_phase0_range: [-12.0, 12.0]
+signal_phase1_range: [-40.0, 40.0]
+# Local multiplet deformation for selected signals/metabolites.
+# spectrum_prob = fraction of spectra where this augmentation is enabled at all.
+# signal_prob = probability per eligible multiplet inside such a spectrum.
+multiplet_artifact_spectrum_prob: 0.0
+multiplet_artifact_signal_prob: 0.0
+multiplet_phase0_range: [0.0, 0.0]
+multiplet_phase1_range: [0.0, 0.0]
+multiplet_subpeak_flip_prob: 0.0
+multiplet_subpeak_flip_phase0_range: [0.0, 0.0]
+multiplet_subpeak_flip_mode: "inner_pair"  # inner pair stays normal; remaining subpeaks are flipped
+multiplet_flip_prob: 0.0
+multiplet_flip_phase0_range: [0.0, 0.0]
+multiplet_subpeak_balance_sigma: 0.0
+multiplet_ripple_prob: 0.0
+multiplet_ripple_amp_range: [0.0, 0.0]
+multiplet_ripple_freq_range: [0.0, 0.0]
+multiplet_ripple_width_range: [0.0, 0.0]
+multiplet_artifact_min_peaks: 2
+multiplet_artifact_name_whitelist: []
+multiplet_artifact_hmdb_whitelist: []
+multiplet_artifact_signal_whitelist: []
+# Global phase distortion applied to the full spectrum after summing all components.
+global_phase0_range: [-5.0, 5.0]
+global_phase1_range: [-18.0, 18.0]
+# Pivot ppm for first-order phase. null = midpoint of the spectrum.
+phase_pivot_ppm: 0.0
+artifact_spectrum_prob: 0.0
+artifact_count_range: [1, 2]
+artifact_concentration_tsv: "metabolites_concentrations.tsv"
+artifact_spinbase_json_path: "data/spinbase/spinbase_1h.json"
+artifact_source_biospecimens: ["Blood", "Cerebrospinal Fluid (CSF)"]
+artifact_concentration_scale_range: [0.25, 1.0]
+parallel: True
+concentration_mode: "integral"   # peak (legacy) or integral (uses nH when available)
+use_nh_amplitude: false          # false forces one amplitude rule for every signal;
+                                 # parsed HMDB nH is unreliable, see BACKLOG.md B1
+normalize_peak_heights: false
+standard_concentration: 1000000.0  # height units for TSP when using height profiles
+
+standard_alias: "TSP-d4"
+reference_target_ppm: 0.0
+reference_target_amp: 1000000   # not used when reference_scale_mode=none
+reference_window: 0.2
+varian_reference_center_ppm: 0.6
+varian_reference_fallback_window: 0.2
+reference_scale_mode: "height"   # height, integral, or none
+reference_target_concentration: null  # used when reference_scale_mode=integral
+reference_target_integral: null       # overrides reference_target_concentration if set
+spinbase_json_path: "data/spinbase/spinbase_hmdb_csf_detected_1h.json"
+metabolites_tsv_path: "data/metabolites_lists/csf_list.tsv"
+signal_manual_positions_tsv_path: "data/metabolites_lists/csf_signal_manual_positions.tsv"
+signal_manual_positions_high_tsv_path: ""
+manual_concentration_scales_tsv_path: "data/metabolites_lists/csf_manual_concentration_scales.tsv"
+constraints_yaml_path: "data/metabolites_lists/csf_constraints.yaml"
+panel_mode: "multi_panel"   # legacy_csf_list or multi_panel
+panel_core_tsv_path: "data/metabolites_lists/csf_panel_core.tsv"
+panel_high_tsv_path: "data/metabolites_lists/csf_panel_high_confidence.tsv"
+panel_medium_tsv_path: "data/metabolites_lists/csf_panel_medium_confidence.tsv"
+panel_optional_tsv_path: "data/metabolites_lists/csf_panel_optional.tsv"
+panel_presence_prob_core: 1.0
+panel_presence_prob_high: 0.3
+panel_presence_prob_medium: 0.1
+panel_presence_prob_optional: 0.01
+# The csf_c1 table without the 20000 rows csf_c1 used, so the two datasets share
+# no core mixture. Built by scripts/filter_profile_table.py; the .json beside the
+# table records the rule and the hashes.
+input_profiles_tsv: "${SPINFORGE_DATA_ROOT}/synthetic/s23/synthetic_all23_csf_presat_height.without_csf_c1.tsv"
+input_profile_value_mode: "anchor_height"  # height, anchor_height, or concentration
+input_profile_order_mode: "shuffle"  # shuffle or sequential
+include_peak_metrics_in_metadata: false
+metadata_hmdb_whitelist: []   # list of HMDB IDs to keep in metadata (empty = all)
+# metadata_name_whitelist: ["3-Hydroxybutyric acid", "Acetic acid", "Acetoacetic acid", "Creatine", "Dimethylamine", "Citric acid", "Choline", "Glycine", "L-Glutamic acid", "L-Alanine", "L-Threonine", "L-Isoleucine", "L-Lysine", "L-Lactic acid", "myo-Inositol", "Pyruvic acid", "Taurine", "Succinic acid", "Creatinine", "L-Glutamine", "L-Leucine", "Mannitol", "D-Mannose", "L-Valine", "Citrulline", "Acetone", "scyllo-Inositol", "Methanol", "Betaine"]   # list of metabolite names to keep in metadata (empty = all)
+metadata_name_whitelist: []   # list of metabolite names to keep in metadata (empty = all)
+
+# water base library
+use_water_library: true
+water_library_path: "${SPINFORGE_DATA_ROOT}/derived/presat/water_library_aug_minimal_50.h5"
+water_model_root: "${SPINFORGE_DATA_ROOT}/experimental/Grouped/1H_D2O_presat"
+water_reference_alias: "TSP-d4"   # available aliases: TSP-d4, DSS, CHCl3
+water_gain: 1.1
+water_ppm_min: -0.6
+water_ppm_max: 10.2
+water_points: 30000
+water_reference_target_amp: 1000000
+water_lam: 1.0e5
+water_lam_outside: 1.0e8
+water_tsp_gamma: 0.00026
+water_tsp_sigma: 0.001415
+water_extra_peak_gamma: 0.00038
+water_extra_peak_sigma: 0.00076
+
+# add macromolecules

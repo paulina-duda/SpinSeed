@@ -1,0 +1,67 @@
+# CSF-G1 recipe r2 (docs/csf_g1_wykonanie.md). Recipe r1 (src/config_csf_g1_r1.yaml) with one
+# change decided by the owner on 2026-10-21: amounts no longer come from the all23 profiles,
+# their anchor table or the csf_c3 manual scales, and need no experimental spectrum. Every
+# metabolite of the four CSF panels is drawn independently; the clean maximum of its
+# strongest signal is log-uniform between SNR 3 and the TSP height. Background, GISSMO
+# geometry and tails stay as in r1 (owner decisions B and C of 2026-10-21); the level that
+# scales the background is limited to the train range (owner, 2026-10-21).
+# Read by scripts/csf_g1_generate.py; its sha256 goes into every manifest.
+
+recipe_id: csf_g1_r2
+dataset_id: csf_g1_r2
+library: "${SPINFORGE_DATA_ROOT}/derived/csf_g1_r1/library/csf-g1-library-r1.json"
+background_library: "${SPINFORGE_DATA_ROOT}/derived/csf_g1_r1/background/csf_g1_backgrounds_r1.h5"
+
+# D1: generation axis inside the acquired band [-0.705, 10.299] ppm of all 15 sources and
+# inside every source's native axis; step 0.0004 ppm exactly.
+axis: {ppm_min: -0.6, ppm_max: 10.2, n_points: 27001}
+
+# Spectral grid of the noise path per series (acqus/procs and TXT headers, 2026-10-20).
+acquisition:
+  2xx: {offset_ppm: 10.30251, sf_mhz: 500.239950702831}
+  B100ul: {offset_ppm: 10.29895, sf_mhz: 500.239952485608}
+  TXT: {offset_ppm: 10.2989501953125, sf_mhz: 500.239952485608}
+
+# Amounts (owner, 2026-10-21). The ten targets are always drawn and then take their state;
+# every other metabolite of the panels is present with the probability of its tier. The
+# positive height of the strongest clean signal (in 0.5-4.2 ppm for the targets) is
+# SNR x sigma_noise with log SNR uniform between log 3 and log(cap x Rop / sigma_noise).
+amounts:
+  rule: snr_loguniform_v1
+  snr_min: 3.0
+  cap_over_rop: 1.0
+  presence: {core: 1.0, high: 0.3, medium: 0.1, optional: 0.01}
+
+states:
+  probabilities: {positive: 0.8, trace: 0.1, absent: 0.1}
+  trace_snr_range: [0.5, 3.0]          # SNR_iso of the strongest clean signal in 0.5-4.2 ppm
+
+# Phase tiers of csf_c3 kept as a robustness range; phi1 multiplied by 10.8/12 so the
+# gradient per ppm stays that of the 12 ppm axis. No sub-line phases (plan section 3.3).
+phase:
+  pivot_ppm: 0.0                       # generation frame
+  phi1_scale: 0.9
+  tiers:
+    very_mild: {spectrum_prob: 0.20, signal_phase_chance: 0.06, signal_phase0_range: [-1.2, 1.2],
+                signal_phase1_range: [-2.7, 2.7], global_phase0_range: [-0.6, 0.6], global_phase1_range: [-1.35, 1.35]}
+    normal: {spectrum_prob: 0.10, signal_phase_chance: 0.26, signal_phase0_range: [-9.0, 9.0],
+             signal_phase1_range: [-25.2, 25.2], global_phase0_range: [-3.5, 3.5], global_phase1_range: [-9.0, 9.0]}
+    strong: {spectrum_prob: 0.006, signal_phase_chance: 0.24, signal_phase0_range: [-9.0, 9.0],
+             signal_phase1_range: [-25.2, 25.2], global_phase0_range: [-3.5, 3.5], global_phase1_range: [-9.0, 9.0]}
+
+# csf_c3 augmentation of the background shape, kept (small, recorded, label independent).
+# level_clip (owner, 2026-10-21, after the first r2 trial): the signal level that scales the
+# background is limited to the range of the train sources' own levels (0.550-2.437), so the
+# level x ratio model is not extrapolated when amounts reach the TSP height.
+background: {warp_strength: 0.05, warp_knots: 8, tilt_range: 0.05, level_clip: train_range}
+
+manual_scales: {apply: false}
+
+roles:
+  trial: {count: 100, seed: 20261022, sources: train}
+  train: {count: 10000, seed: 42, sources: train}
+  dev_select: {count: 1200, seed: 43, sources: dev_select}
+  dev_cal: {count: 1200, seed: 44, sources: dev_cal}
+  test: {count: 2000, seed: 45, sources: test}
+
+production_blockers: []

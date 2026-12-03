@@ -1,0 +1,230 @@
+# Liver-presat v2 overlay. Load this over src/config.yaml with --config-overlay.
+# It is intentionally species-agnostic: ws, wl and wsz3m are represented by
+# continuous variation in ppm shifts, MM/lipid burden and nuisance chemistry.
+
+liver_macromolecules_enabled: true
+liver_macromolecule_profile_probabilities:
+  trace: 0.10
+  low: 0.25
+  medium: 0.50
+  high: 0.15
+liver_macromolecule_height_ranges:
+  trace: [0.0005, 0.0020]
+  low: [0.0020, 0.0080]
+  medium: [0.0040, 0.0160]
+  high: [0.0100, 0.0350]
+liver_macromolecule_global_gain_range: [0.75, 1.15]
+liver_macromolecule_shared_shift_range: [-0.006, 0.006]
+liver_macromolecule_fine_count_multipliers:
+  trace: 0.75
+  low: 1.50
+  medium: 2.25
+  high: 2.75
+liver_macromolecule_fine_height_fraction_range: [0.08, 0.30]
+liver_macromolecule_fine_offset_range: [-0.10, 0.10]
+liver_macromolecule_fine_gamma_range: [0.00018, 0.00150]
+liver_macromolecule_fine_sigma_range: [0.00050, 0.00350]
+liver_macromolecule_roughness_p95_ranges:
+  trace: [0.00008, 0.00030]
+  low: [0.00020, 0.00075]
+  medium: [0.00045, 0.00140]
+  high: [0.00075, 0.00220]
+liver_macromolecule_roughness_sigma_points_range: [1.5, 2.3]
+liver_macromolecule_roughness_envelope_floor: 0.08
+
+# Weak unlabeled families stand in for liver compounds that are absent from
+# the current SpinBase panel. They remain excluded from named GT targets.
+liver_universal_unknown_nuisance_family_range: [25, 80]
+liver_unknown_family_size_range: [1, 3]
+liver_unknown_height_range: [0.00035, 0.00400]
+liver_unknown_spacing_range: [0.003, 0.020]
+liver_unknown_height_distribution: uniform
+liver_unknown_ppm_regions:
+  - ppm_min: 0.55
+    ppm_max: 3.00
+    weight: 0.44
+  - ppm_min: 3.00
+    ppm_max: 4.25
+    weight: 0.36
+  - ppm_min: 4.25
+    ppm_max: 5.20
+    weight: 0.05
+  - ppm_min: 5.20
+    ppm_max: 9.20
+    weight: 0.15
+
+# Broad envelopes leave a correlated hump after arPLS; fine components make
+# the same hump break into several DeepPicker Voigts, as in experimental data.
+liver_macromolecule_bands:
+  - name: lipid_CH3_MM09
+    center_ppm: 0.90
+    presence_prob: 0.98
+    relative_height_range: [0.75, 1.25]
+    center_jitter_range: [-0.018, 0.018]
+    broad_count_range: [2, 4]
+    broad_offset_range: [-0.055, 0.055]
+    fine_count_range: [3, 7]
+    fine_offset_range: [-0.075, 0.075]
+  - name: lipid_CH2_MM13
+    center_ppm: 1.28
+    presence_prob: 0.99
+    relative_height_range: [1.20, 2.00]
+    center_jitter_range: [-0.020, 0.020]
+    broad_count_range: [3, 6]
+    broad_offset_range: [-0.075, 0.075]
+    fine_count_range: [5, 10]
+    fine_offset_range: [-0.105, 0.105]
+  - name: lipid_beta_CH2_MM16
+    center_ppm: 1.58
+    presence_prob: 0.92
+    relative_height_range: [0.45, 0.90]
+    broad_count_range: [2, 4]
+    fine_count_range: [2, 6]
+  - name: lipid_allylic_MM20
+    center_ppm: 2.03
+    presence_prob: 0.93
+    relative_height_range: [0.50, 1.00]
+    broad_count_range: [2, 4]
+    fine_count_range: [2, 6]
+  - name: lipid_alpha_CH2_MM23
+    center_ppm: 2.26
+    presence_prob: 0.90
+    relative_height_range: [0.35, 0.80]
+    broad_count_range: [2, 4]
+    fine_count_range: [2, 5]
+  - name: lipid_diallylic_MM28
+    center_ppm: 2.78
+    presence_prob: 0.82
+    relative_height_range: [0.25, 0.65]
+    broad_count_range: [2, 4]
+    fine_count_range: [2, 5]
+  - name: choline_headgroup_MM32
+    center_ppm: 3.22
+    presence_prob: 0.86
+    relative_height_range: [0.25, 0.70]
+    broad_count_range: [2, 4]
+    fine_count_range: [3, 7]
+  - name: protein_carbohydrate_MM37
+    center_ppm: 3.72
+    presence_prob: 0.92
+    relative_height_range: [0.35, 0.90]
+    broad_count_range: [3, 6]
+    broad_offset_range: [-0.10, 0.10]
+    fine_count_range: [5, 11]
+    fine_offset_range: [-0.14, 0.14]
+  - name: glycerol_MM42
+    center_ppm: 4.18
+    presence_prob: 0.75
+    relative_height_range: [0.18, 0.50]
+    broad_count_range: [2, 4]
+    fine_count_range: [2, 5]
+  - name: olefinic_MM53
+    center_ppm: 5.30
+    presence_prob: 0.76
+    relative_height_range: [0.20, 0.55]
+    broad_count_range: [2, 4]
+    fine_count_range: [2, 5]
+  - name: protein_aromatic_MM72
+    center_ppm: 7.20
+    presence_prob: 0.85
+    relative_height_range: [0.10, 0.32]
+    broad_count_range: [2, 5]
+    broad_offset_range: [-0.16, 0.16]
+    fine_count_range: [3, 8]
+    fine_offset_range: [-0.20, 0.20]
+  - name: protein_aromatic_MM78
+    center_ppm: 7.80
+    presence_prob: 0.78
+    relative_height_range: [0.08, 0.26]
+    broad_count_range: [2, 5]
+    broad_offset_range: [-0.16, 0.16]
+    fine_count_range: [3, 7]
+    fine_offset_range: [-0.20, 0.20]
+  - name: protein_aromatic_MM84
+    center_ppm: 8.40
+    presence_prob: 0.62
+    relative_height_range: [0.05, 0.18]
+    broad_count_range: [2, 4]
+    broad_offset_range: [-0.14, 0.14]
+    fine_count_range: [2, 6]
+    fine_offset_range: [-0.18, 0.18]
+
+liver_hierarchical_shift_enabled: true
+# Every metabolite follows the same hierarchical random-shift policy.  The
+# broad tail trains tolerance to pH, matrix and residual-registration shifts
+# without treating L-lactate, or any other metabolite, as a special case.
+liver_shift_regimes:
+  - name: typical
+    probability: 0.60
+    global_shift_range: [-0.003, 0.003]
+    metabolite_shift_range: [-0.006, 0.006]
+    signal_shift_range: [-0.002, 0.002]
+    line_shift_range: [-0.00015, 0.00015]
+  - name: broad
+    probability: 0.30
+    global_shift_range: [-0.006, 0.006]
+    metabolite_shift_range: [-0.011, 0.011]
+    signal_shift_range: [-0.004, 0.004]
+    line_shift_range: [-0.00025, 0.00025]
+  - name: wide_tail
+    probability: 0.10
+    global_shift_range: [-0.010, 0.010]
+    metabolite_shift_range: [-0.016, 0.016]
+    signal_shift_range: [-0.006, 0.006]
+    line_shift_range: [-0.00035, 0.00035]
+
+# V2.1 keeps the original universal_v2 distribution available unchanged.
+# These profiles are selected only by --domain-profile universal_v2_calibrated.
+# Their weak resonances are synthetic and unlabeled; no experimental spectrum
+# is copied into the generated trace. The initial ranges intentionally span
+# the experimental DeepPicker density and are validated by a smoke run before
+# any multi-thousand-spectrum slot is accepted.
+liver_v21_calibration_profiles:
+  - name: sparse_guard
+    probability: 0.10
+    metabolite_scale_multiplier_range: [0.45, 0.75]
+    known_nuisance_max_delta_range: [-5, 5]
+    unknown_nuisance_family_range: [25, 60]
+    unknown_height_scale_range: [0.70, 1.00]
+    unknown_height_distribution: log_uniform
+    macromolecule_profile_probabilities:
+      trace: 0.15
+      low: 0.60
+      medium: 0.25
+      high: 0.00
+  - name: experimental_core
+    probability: 0.50
+    metabolite_scale_multiplier_range: [0.38, 0.68]
+    known_nuisance_max_delta_range: [5, 15]
+    unknown_nuisance_family_range: [45, 90]
+    unknown_height_scale_range: [0.80, 1.15]
+    unknown_height_distribution: log_uniform
+    macromolecule_profile_probabilities:
+      trace: 0.00
+      low: 0.25
+      medium: 0.65
+      high: 0.10
+  - name: dense_mm
+    probability: 0.30
+    metabolite_scale_multiplier_range: [0.35, 0.62]
+    known_nuisance_max_delta_range: [10, 22]
+    unknown_nuisance_family_range: [80, 140]
+    unknown_height_scale_range: [0.85, 1.25]
+    unknown_height_distribution: log_uniform
+    macromolecule_profile_probabilities:
+      trace: 0.00
+      low: 0.05
+      medium: 0.55
+      high: 0.40
+  - name: wide_tail_stress
+    probability: 0.10
+    metabolite_scale_multiplier_range: [0.30, 0.58]
+    known_nuisance_max_delta_range: [12, 28]
+    unknown_nuisance_family_range: [120, 200]
+    unknown_height_scale_range: [0.75, 1.20]
+    unknown_height_distribution: log_uniform
+    macromolecule_profile_probabilities:
+      trace: 0.00
+      low: 0.00
+      medium: 0.35
+      high: 0.65

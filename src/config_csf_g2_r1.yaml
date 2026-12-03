@@ -1,0 +1,69 @@
+# CSF-G2 recipe r1 (docs/csf_g2_wykonanie.md; owner decisions of 2026-10-26 in
+# spinsense-ml/docs/csf_g2_spinforge_prompt.md). Library r1 and the 15 backgrounds r1 of CSF-G1
+# unchanged; positions from src/csf_g2/positions.py; states 70/10/20; role map 7/3/3/2;
+# derivative bank on every parent; intervention bank on dev_select and test.
+# Read by scripts/csf_g2_generate.py; its sha256 goes into every manifest and record.
+
+recipe_id: csf_g2_r1
+dataset_id: csf_g2
+library: "${SPINFORGE_DATA_ROOT}/derived/csf_g1_r1/library/csf-g1-library-r1.json"
+background_library: "${SPINFORGE_DATA_ROOT}/derived/csf_g1_r1/background/csf_g1_backgrounds_r1.h5"
+h_library: "${SPINFORGE_DATA_ROOT}/derived/csf_g2/h/csf-g2-h-v1.json"
+
+axis: {ppm_min: -0.6, ppm_max: 10.2, n_points: 27001}
+
+acquisition:
+  2xx: {offset_ppm: 10.30251, sf_mhz: 500.239950702831}
+  B100ul: {offset_ppm: 10.29895, sf_mhz: 500.239952485608}
+  TXT: {offset_ppm: 10.2989501953125, sf_mhz: 500.239952485608}
+
+# Amounts as csf_g1_r2: the clean maximum of each metabolite's strongest signal (targets: in
+# 0.5-4.2 ppm) log-uniform between SNR 3 and the TSP height; presence by panel tier.
+amounts:
+  rule: snr_loguniform_v1
+  snr_min: 3.0
+  cap_over_rop: 1.0
+  presence: {core: 1.0, high: 0.3, medium: 0.1, optional: 0.01}
+
+# Plan section 3.4: per panel metabolite 20% absent, 10% trace, 70% positive.
+states:
+  probabilities: {positive: 0.7, trace: 0.1, absent: 0.2}
+  trace_snr_range: [0.5, 3.0]
+
+phase:
+  pivot_ppm: 0.0
+  phi1_scale: 0.9
+  tiers:
+    very_mild: {spectrum_prob: 0.20, signal_phase_chance: 0.06, signal_phase0_range: [-1.2, 1.2],
+                signal_phase1_range: [-2.7, 2.7], global_phase0_range: [-0.6, 0.6], global_phase1_range: [-1.35, 1.35]}
+    normal: {spectrum_prob: 0.10, signal_phase_chance: 0.26, signal_phase0_range: [-9.0, 9.0],
+             signal_phase1_range: [-25.2, 25.2], global_phase0_range: [-3.5, 3.5], global_phase1_range: [-9.0, 9.0]}
+    strong: {spectrum_prob: 0.006, signal_phase_chance: 0.24, signal_phase0_range: [-9.0, 9.0],
+             signal_phase1_range: [-25.2, 25.2], global_phase0_range: [-3.5, 3.5], global_phase1_range: [-9.0, 9.0]}
+
+# Background shape augmentation as csf_g1_r2; amplitude statistics (D11) and the level clip
+# recomputed from the seven G2 train sources (plan section 3.5).
+background: {warp_strength: 0.05, warp_knots: 8, tilt_range: 0.05, level_clip: train_range}
+
+banks:
+  derivative:
+    types: [remove_metabolite, unknown_in_place, competitor]
+    competitor_fwhm_range: [0.0, 2.0]
+    competitor_height_ratio: [0.5, 2.0]
+  intervention:
+    types: [move_-6mppm, move_-3.5mppm, move_-1mppm, move_+1mppm, move_+3.5mppm, move_+6mppm, siblings_weakened,
+            siblings_removed, amount_x0.5, amount_x2, copy_in_place, decoy_at_prior, target_at_prior]
+    sibling_weaken_factor: 0.3
+    window_margin_ppm: 0.03
+    prior_layer_mppm: 0.2
+
+roles:
+  trial_train: {count: 420, seed: 20261026, sources: train}
+  trial_dev_select: {count: 180, seed: 20261027, sources: dev_select, intervention_parents_per_signal: 3}
+  trial_dev_cal: {count: 180, seed: 20261028, sources: dev_cal, cal_fit_per_source: 30}
+  train: {count: 8000, seed: 42, sources: train}
+  dev_select: {count: 1800, seed: 43, sources: dev_select, intervention_parents_per_signal: 32}
+  dev_cal: {count: 3600, seed: 44, sources: dev_cal, cal_fit_per_source: 600}
+  test: {count: 2000, seed: 45, sources: test, intervention_parents_per_signal: 32, closed: true}
+
+production_blockers: []

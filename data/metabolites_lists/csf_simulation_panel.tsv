@@ -1,0 +1,234 @@
+hmdb_id	name	min_μM	max_μM	presence_prob	panel	panel_sources	value_source	anchor	shift_ppm
+HMDB0000011	3-Hydroxybutyric acid	0	365	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:5_records	1.209	0.002
+HMDB0000042	Acetic acid	31	410	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:4_records	1.910	0.013
+HMDB0000060	Acetoacetic acid	0	38.5	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:4_records	2.270	0.012
+HMDB0001659	Acetone	0	182	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:3_records	2.220	0.018
+HMDB0000097	Choline	2	13	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:2_records	3.189	0.018
+HMDB0000094	Citric acid	75	630	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:6_records	2.540	0.018
+HMDB0000064	Creatine	31	57	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:1_record	3.020	0.022
+HMDB0000562	Creatinine	31	92.4	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:3_records	3.030	0.020
+HMDB0000122	D-Glucose (alpha)	1560	7040	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:5_records	5.226;4.634	0.008
+HMDB0000169	D-Mannose	11	72	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:2_records	3.352	-0.003
+HMDB0000142	Formic acid	16	48	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:1_record	8.440	0.017
+HMDB0000123	Glycine	0	7011	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:22_records	3.540	-0.026
+HMDB0000161	L-Alanine	3.59	73	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:12_records	1.474	0.014
+HMDB0000148	L-Glutamic acid	0	92	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:10_records	2.047	-0.005
+HMDB0000641	L-Glutamine	228	885	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:12_records	2.132	0.000
+HMDB0000172	L-Isoleucine	0.3	18.2	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:11_records	0.913	-0.010
+HMDB0000190	L-Lactic acid	0	4150	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:18_records	4.111	0.003
+HMDB0000182	L-Lysine	6	43	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:10_records	3.016	0.003
+HMDB0000158	L-Tyrosine	3	33.4	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:10_records	6.894	0.001
+HMDB0000883	L-Valine	4	32	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:9_records	1.036	0.002
+HMDB0000765	Mannitol	2.8	7.3	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:4_records	3.664	0.009
+HMDB0000211	myo-Inositol	44	205	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:17_records	3.629	-0.001
+HMDB0000243	Pyruvic acid	11	185	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:8_records	2.460	-0.081
+HMDB0006088	scyllo-Inositol	2	8	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:1_record	3.320	-0.037
+HMDB0000254	Succinic acid	1	260	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:6_records	2.393	0.002
+HMDB0000251	Taurine	0	16.1	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:9_records	3.250	0.034
+HMDB0000294	Urea	0	7640	1.0	core	csf_list;core	hmdb_csf_concentration_tsv:2_records	5.780	-0.002
+HMDB0000043	Betaine	1	1	0.3	high	csf_list;high	missing_hmdb_csf_concentration_fallback_1	3.250	-0.004
+HMDB0000904	Citrulline	0	7.04	0.3	high	csf_list;high	hmdb_csf_concentration_tsv:7_records	3.160	-0.002
+HMDB0000087	Dimethylamine	1	3	0.3	high	csf_list;high	hmdb_csf_concentration_tsv:1_record	2.500	-0.004
+HMDB0000092	Dimethylglycine	1	1	0.3	high	high	missing_hmdb_csf_concentration_fallback_1		
+HMDB0000112	gamma-Aminobutyric acid	0.02	0.45	0.3	high	high	hmdb_csf_concentration_tsv:6_records		
+HMDB0000131	Glycerol	11	53	0.3	high	high	hmdb_csf_concentration_tsv:3_records		
+HMDB0000128	Guanidoacetic acid	0.02	0.114	0.3	high	high	hmdb_csf_concentration_tsv:2_records		
+HMDB0001873	Isobutyric acid	0	3.6	1.0	high	csf_list;high	hmdb_csf_concentration_tsv:1_record	1.210	-0.008
+HMDB0000517	L-Arginine	6.8	29000	0.3	high	high	hmdb_csf_concentration_tsv:12_records		
+HMDB0000168	L-Asparagine	0	30.1	0.3	high	high	hmdb_csf_concentration_tsv:9_records		
+HMDB0000191	L-Aspartic acid	0	4.82	0.3	high	high	hmdb_csf_concentration_tsv:8_records		
+HMDB0000174	L-Fucose	1	1	0.3	high	csf_list;high	missing_hmdb_csf_concentration_fallback_1	1.210	-0.021
+HMDB0000177	L-Histidine	0	28.2	0.3	high	high	hmdb_csf_concentration_tsv:13_records		
+HMDB0000696	L-Methionine	0	9.2	0.3	high	high	hmdb_csf_concentration_tsv:10_records		
+HMDB0000159	L-Phenylalanine	2	28	0.3	high	csf_list;high	hmdb_csf_concentration_tsv:10_records	7.310	-0.075
+HMDB0000162	L-Proline	0	8	0.3	high	high	hmdb_csf_concentration_tsv:5_records		
+HMDB0000187	L-Serine	6.93	105	0.3	high	high	hmdb_csf_concentration_tsv:22_records		
+HMDB0000167	L-Threonine	1.32756	60	0.3	high	csf_list;high	hmdb_csf_concentration_tsv:10_records	1.309	-0.164
+HMDB0000929	L-Tryptophan	0	28.6	0.3	high	csf_list;high	hmdb_csf_concentration_tsv:14_records	7.524	-0.096
+HMDB0000156	Malic acid	0	6	0.3	high	high	hmdb_csf_concentration_tsv:2_records		
+HMDB0000812	N-Acetyl-L-aspartic acid	0.43	1.19	0.3	high	high	hmdb_csf_concentration_tsv:1_record		
+HMDB0001067	N-Acetylaspartylglutamic acid	0	12.68	0.3	high	high	hmdb_csf_concentration_tsv:3_records		
+HMDB0000230	N-Acetylneuraminic acid	4.8	19	0.3	high	high	hmdb_csf_concentration_tsv:1_record		
+HMDB0000214	Ornithine	2.3	13	0.3	high	high	hmdb_csf_concentration_tsv:10_records		
+HMDB0001565	Phosphorylcholine	0.71	2.13	0.3	high	high	hmdb_csf_concentration_tsv:1_record		
+HMDB0000272	Phosphoserine	2.5	5.9	0.3	high	high	hmdb_csf_concentration_tsv:2_records		
+HMDB0000267	Pyroglutamic acid	10	77	0.3	high	high	hmdb_csf_concentration_tsv:2_records		
+HMDB0000232	Quinolinic acid	0.012	0.1	0.3	high	high	hmdb_csf_concentration_tsv:7_records		
+HMDB0000925	Trimethylamine N-oxide	1	1	0.3	high	high	missing_hmdb_csf_concentration_fallback_1		
+HMDB0000292	Xanthine	1.8	20	0.3	high	high	hmdb_csf_concentration_tsv:3_records		
+HMDB0000023	(S)-3-Hydroxyisobutyric acid	0	36	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0001857	1,3-Dimethyluric acid	1	1	0.1	medium	medium	missing_hmdb_csf_concentration_fallback_1		
+HMDB0002712	1,5-Anhydrosorbitol	11	141.1	0.1	medium	medium	hmdb_csf_concentration_tsv:3_records		
+HMDB0000001	1-Methylhistidine	2.26	5.74	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000407	2-Hydroxy-3-methylbutyric acid	0	14	0.1	medium	medium	hmdb_csf_concentration_tsv:3_records		
+HMDB0000008	2-Hydroxybutyric acid	10	85	0.1	medium	medium	hmdb_csf_concentration_tsv:4_records		
+HMDB0000754	3-Hydroxyisovaleric acid	0	10	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000491	3-Methyl-2-oxovaleric acid	0	4	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000479	3-Methylhistidine	1.39	6.25	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000511	Capric acid	1	1	0.1	medium	medium	missing_hmdb_csf_concentration_fallback_1		
+HMDB0000072	cis-Aconitic acid	2	27	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000660	D-Fructose	69	260	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0001311	D-Lactic acid	1	1	0.1	medium	medium	missing_hmdb_csf_concentration_fallback_1		
+HMDB0000149	Ethanolamine	2.62	17.1	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000134	Fumaric acid	1	57	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000107	Galactitol	1.17	2.47	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000086	Glycerophosphocholine	2.7	5.11	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000115	Glycolic acid	4	104	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000870	Histamine	0.00033	0.38	0.1	medium	medium	hmdb_csf_concentration_tsv:3_records		
+HMDB0000157	Hypoxanthine	0.6	6.68	0.1	medium	medium	hmdb_csf_concentration_tsv:5_records		
+HMDB0000718	Isovaleric acid	0	2.7	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000201	L-Acetylcarnitine	0.174	0.47	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000691	Malonic acid	4.5	4.5	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000202	Methylmalonic acid	0.15	0.64	0.1	medium	csf_list;medium	hmdb_csf_concentration_tsv:4_records	1.230	-0.055
+HMDB0001844	Methylsuccinic acid	1	1	0.1	medium	medium	missing_hmdb_csf_concentration_fallback_1		
+HMDB0000223	Oxalacetic acid	6.1	42	0.1	medium	medium	hmdb_csf_concentration_tsv:2_records		
+HMDB0000208	Oxoglutaric acid	0	16	0.1	medium	medium	hmdb_csf_concentration_tsv:6_records		
+HMDB0000237	Propionic acid	0	6	1.0	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0001414	Putrescine	0.18	0.28	0.1	medium	medium	hmdb_csf_concentration_tsv:1_record		
+HMDB0000943	Threonic acid	1	1	0.1	medium	medium	missing_hmdb_csf_concentration_fallback_1		
+HMDB0001859	Acetaminophen	5	17	0.01	optional	optional	hmdb_csf_concentration_tsv:1_record		
+HMDB0000474	Butanone	1	1	0.01	optional	optional	missing_hmdb_csf_concentration_fallback_1		
+HMDB0001847	Caffeine	1	1	0.01	optional	optional	missing_hmdb_csf_concentration_fallback_1		
+HMDB0004983	Dimethyl sulfone	1	17.5	0.01	optional	optional	hmdb_csf_concentration_tsv:2_records		
+HMDB0000108	Ethanol	1	1	0.01	optional	optional	missing_hmdb_csf_concentration_fallback_1		
+HMDB0000863	Isopropyl alcohol	0	78	0.01	optional	optional	hmdb_csf_concentration_tsv:1_record		
+HMDB0006478	Isovaleraldehyde	14.9	14.9	0.01	optional	optional	hmdb_csf_concentration_tsv:1_record		
+HMDB0001881	Propylene glycol	0	83	0.01	optional	optional	hmdb_csf_concentration_tsv:2_records		
+HMDB0000687	L-Leucine	1.4	25	1.0	csf_list	csf_list	hmdb_csf_concentration_tsv:9_records	1.726	0.003
+HMDB0001875	Methanol	8	80	1.0	csf_list	csf_list	hmdb_csf_concentration_tsv:1_record	3.340	0.025
+HMDB0000336	(R)-3-Hydroxyisobutyric acid	0.03	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000898	1-Methylhistamine	1.5e-05	0.0134	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:6_records		
+HMDB0001123	2-Aminobenzoic acid	7.3e-06	1.27e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0003671	2-Heptanone	0	0.0018	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000005	2-Ketobutyric acid	0.034	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001336	3,4-Dihydroxybenzeneacetic acid	8e-07	4.5e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0000318	3,4-Dihydroxyphenylglycol	0.001366	0.002714	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000428	3-Hydroxyglutaric acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0000440	3-Hydroxyphenylacetic acid	7e-05	0.0003	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0003332	3-Methoxy-4-Hydroxyphenylglycol sulfate	0.000605	0.001219	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000022	3-Methoxytyramine	1.2e-05	3.77e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0001434	3-Methoxytyrosine	0	0.0031	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:7_records		
+HMDB0001904	3-Nitrotyrosine	1.48e-05	0.0391	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0003464	4-Guanidinobutanoic acid	0	0.00025	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000017	4-Pyridoxic acid	9e-07	3e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000763	5-Hydroxyindoleacetic acid	0.00014	0.01122	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:14_records		
+HMDB0000450	5-Hydroxylysine	0	0.008	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0001855	5-Hydroxytryptophol	0	0.00224	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000032	7-Dehydrocholesterol	0	0.0002	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000501	7-Ketocholesterol	7.4e-06	5e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000895	Acetylcholine	0.00025	0.00043	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000034	Adenine	0	0.002	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000050	Adenosine	0	0.001	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000045	Adenosine monophosphate	0	0.002	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000538	Adenosine triphosphate	0.0182	0.0188	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000448	Adipic acid	0.0032	0.0216	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001341	ADP	0.01875	0.01925	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001432	Agmatine	0.002401	0.003799	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000462	Allantoin	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000019	alpha-Ketoisovaleric acid	0.014	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000053	Androstenedione	2e-07	2e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000784	Azelaic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000056	beta-Alanine	0.00011	0.00037	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000054	Bilirubin	0	0.002	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000468	Biopterin	0.0001	0.00052	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0000030	Biotin	2.5e-06	8.64e-06	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000039	Butyric acid	0	0.028	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000535	Caproic acid	0.01	0.015	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000482	Caprylic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001046	Cotinine	0.000297	0.001943	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000058	Cyclic AMP	0.00013	0.00029	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0000089	Cytidine	0.0012	0.0076	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000568	D-Arabitol	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0006483	D-Aspartic acid	0	0.01	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000143	D-Galactose	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000283	D-Ribose	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0004136	D-Threitol	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0002917	D-Xylitol	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000012	Deoxyuridine	0	0.001	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000038	Dihydrobiopterin	4e-06	0.00014	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000079	Dihydrothymine	0.008	0.014	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000076	Dihydrouracil	0.011	0.031	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0002303	Dimethylsulfide	0	0.01	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000638	Dodecanoic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000073	Dopamine	0	7.9e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0000068	Epinephrine	0	0.00062	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0002994	Erythritol	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000151	Estradiol	7e-09	1.1e-07	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000622	Ethylmalonic acid	0.0015	0.0069	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000121	Folic acid	5.5e-05	0.00077	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0000661	Glutaric acid	0	0.0131	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000125	Glutathione	0.0104	0.0136	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000139	Glyceric acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0003157	Guanidinosuccinic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0001201	Guanosine diphosphate	0.01833	0.01887	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001273	Guanosine triphosphate	0.01798	0.01862	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0005994	Hexanal	0	0.001	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000714	Hippuric acid	0.0011	0.0012	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000670	Homo-L-arginine	0.003	0.011	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000745	Homocarnosine	0.002	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000742	Homocysteine	0.00022	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0000118	Homovanillic acid	3.4e-06	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:34_records		
+HMDB0000746	Hydroxyisocaproic acid	0	0.007	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000700	Hydroxypropionic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0002024	Imidazoleacetic acid	2.5e-05	2.9e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000197	Indoleacetic acid	5e-05	0.004133	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0000195	Inosine	0	0.012	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000175	Inosinic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000193	Isocitric acid	0.01	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000695	Ketoleucine	0.006	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000715	Kynurenic acid	9e-06	0.0008	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0000694	L-2-Hydroxyglutaric acid	0	0.023	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000557	L-Alloisoleucine	0	0.005	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000452	L-alpha-Aminobutyric acid	0.013	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0000646	L-Arabinose	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0001851	L-Arabitol	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000099	L-Cystathionine	0.00018	0.0003	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000574	L-Cysteine	0.00017	0.00108	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000192	L-Cystine	0	0.015	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000181	L-Dopa	0	0.00025	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000684	L-Kynurenine	9.75468e-07	0.00061	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0000673	Linoleic acid	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001389	Melatonin	0	0.000558	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001522	Methylguanidine	0	0.0005	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0002820	Methylimidazoleacetic acid	6.2e-05	0.0009968	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000806	Myristic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000845	Neopterin	2e-05	0.000272	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0001488	Nicotinic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000216	Norepinephrine	8e-07	0.00031	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000819	Normetanephrine	5.2e-05	5.2e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000224	O-Phosphoethanolamine	0.047	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000207	Oleic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000020	p-Hydroxyphenylacetic acid	0.00043	0.00057	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000220	Palmitic acid	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001355	Parathion	0.000687	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000209	Phenylacetic acid	0.001282	0.00306	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0002243	Picolinic acid	0.0021	0.0046	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000070	Pipecolic acid	0	0.016	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:8_records		
+HMDB0001830	Progesterone	2e-07	2e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0003366	Propanal	0.0017	0.0069	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001220	Prostaglandin E2	0	0.0002	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0001545	Pyridoxal	0.00016	0.00056	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001491	Pyridoxal 5'-phosphate	6.89e-06	0.00089	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:11_records		
+HMDB0001431	Pyridoxamine	3e-06	9e-06	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000239	Pyridoxine	0	3e-07	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000508	Ribitol	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:4_records		
+HMDB0000244	Riboflavin	0.003	0.004	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000939	S-Adenosylhomocysteine	1e-05	0.000311	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0000271	Sarcosine	0	0.05	0.005	noise	noise	missing_hmdb_csf_concentration_noise_fallback		
+HMDB0000238	Sepiapterin	0	1e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000259	Serotonin	8e-08	0.00025	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:6_records		
+HMDB0001348	SM(d18:1/18:0)	0.00186	0.00494	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000247	Sorbitol	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:5_records		
+HMDB0001257	Spermidine	0.0008	0.0016	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001256	Spermine	0.0013	0.0015	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000827	Stearic acid	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000893	Suberic acid	0	0.034	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001259	Succinic acid semialdehyde	0.05	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000234	Testosterone	2e-07	2e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000235	Thiamine	5e-05	0.001953	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:3_records		
+HMDB0001372	Thiamine pyrophosphate	1e-05	5.4e-05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000262	Thymine	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:2_records		
+HMDB0000906	Trimethylamine	0.000492	0.000866	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000300	Uracil	0	0.003	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0000026	Ureidopropionic acid	0	0.005	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:1_record		
+HMDB0001490	Vanylglycol	0	0.05	0.005	noise	noise	hmdb_csf_concentration_tsv_scaled_noise_0.01_capped_0.05uM:22_records		

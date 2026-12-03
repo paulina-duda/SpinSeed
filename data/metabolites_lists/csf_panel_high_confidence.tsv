@@ -1,0 +1,31 @@
+hmdb_id	name	anchor	shift_ppm	presence_prob	anchor_height_min	anchor_height_max
+HMDB0000043	Betaine			0.3	1000	1600
+HMDB0000904	Citrulline			0.3	961	1442
+HMDB0000092	Dimethylglycine			0.3	196	294
+HMDB0000087	Dimethylamine			0.3	5633	8450
+HMDB0000112	gamma-Aminobutyric acid			0.3	2367	3550
+HMDB0000132	Glycerol			0.3	159	238
+HMDB0000128	Guanidoacetic acid			0.3	34366	51549
+HMDB0001873	Isobutyric acid			1	3385	5416
+HMDB0000517	L-Arginine			0.3	9300	13950
+HMDB0000168	L-Asparagine			0.3	4045	6067
+HMDB0000191	L-Aspartic acid			0.3	1414	2121
+HMDB0000174	L-Fucose			0.3	1590	2385
+HMDB0000177	L-Histidine			0.3	4045	6067
+HMDB0000696	L-Methionine			0.3	3313	4970
+HMDB0000159	L-Phenylalanine			0.3	961	1442
+HMDB0000162	L-Proline			0.3	1481	2222
+HMDB0000187	L-Serine			0.3	14273	21410
+HMDB0000167	L-Threonine			0.3	14951	22426
+HMDB0000929	L-Tryptophan			0.3	6890	10335
+HMDB0000156	Malic acid			0.3	3306	4959
+HMDB0000812	N-Acetyl-L-aspartic acid			0.3	1689	2534
+HMDB0001067	N-Acetylaspartylglutamic acid			0.3	1308	1963
+HMDB0000230	N-Acetylneuraminic acid			0.3	1555	2332
+HMDB0000214	Ornithine			0.3	709	1063
+HMDB0001565	Phosphorylcholine			0.3	32967	49451
+HMDB0000272	Phosphoserine			0.3	14421	21631
+HMDB0000267	Pyroglutamic acid			0.3	4019	6028
+HMDB0000232	Quinolinic acid			0.3	152	228
+HMDB0000925	Trimethylamine N-oxide			0.3	7984	11976
+HMDB0000292	Xanthine			0.3	157	236

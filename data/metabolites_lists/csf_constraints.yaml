@@ -1,0 +1,27 @@
+rules:
+  - id: creatine_3p02_leq_creatinine_3p03
+    type: signal_relation
+    enabled: true
+    left:
+      hmdb_id: HMDB0000064
+      signal_index: 1
+    relation: "<="
+    right:
+      hmdb_id: HMDB0000562
+      signal_index: 0
+    metric: peak_proxy
+    adjust: left
+    margin_factor: 1.0
+  - id: pyruvic_2p46_geq_succinic_2p39
+    type: signal_relation
+    enabled: true
+    left:
+      hmdb_id: HMDB0000243
+      signal_index: 0
+    relation: ">"
+    right:
+      hmdb_id: HMDB0000254
+      signal_index: 0
+    metric: peak_proxy
+    adjust: right
+    margin_factor: 1.3

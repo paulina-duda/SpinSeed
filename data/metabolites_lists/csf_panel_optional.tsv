@@ -1,0 +1,9 @@
+hmdb_id	name	anchor	shift_ppm	presence_prob	anchor_height_min	anchor_height_max
+HMDB0001859	Acetaminophen			0.01	2739	4564
+HMDB0000474	Butanone			0.01	342	570
+HMDB0001847	Caffeine			0.01	10466	17443
+HMDB0004983	Dimethyl sulfone			0.01	419	699
+HMDB0000108	Ethanol			0.01	1364	2274
+HMDB0000863	Isopropyl alcohol			0.01	1403	2339
+HMDB0006478	Isovaleraldehyde			0.01	945	1575
+HMDB0001881	Propylene glycol			0.01	2580	4300

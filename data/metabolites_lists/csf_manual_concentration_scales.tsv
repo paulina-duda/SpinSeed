@@ -1,0 +1,435 @@
+hmdb_id	name	signal_index	center_ppm	pattern	scale_percent
+TSP-D4	TSP-d4			metabolite	100
+TSP-D4	TSP-d4	0	0.000	t	100
+HMDB0000064	Creatine			metabolite	100
+HMDB0000064	Creatine	0	3.920	s	100
+HMDB0000064	Creatine	1	3.020	s	100
+HMDB0000562	Creatinine			metabolite	100
+HMDB0000562	Creatinine	0	3.030	s	100
+HMDB0000562	Creatinine	1	4.050	s	100
+HMDB0000182	L-Lysine			metabolite	30
+HMDB0000182	L-Lysine	0	1.460	m	100
+HMDB0000182	L-Lysine	1	1.710	m	100
+HMDB0000182	L-Lysine	2	1.890	m	100
+HMDB0000182	L-Lysine	3	3.020	t	100
+HMDB0000182	L-Lysine	4	3.740	t	100
+HMDB0000122	D-Glucose			metabolite	100
+HMDB0000122	D-Glucose	0	3.233	dd	100
+HMDB0000122	D-Glucose	1	3.398	m	100
+HMDB0000122	D-Glucose	2	3.458	m	50
+HMDB0000122	D-Glucose	3	3.524	dd	100
+HMDB0000122	D-Glucose	4	3.728	m	100
+HMDB0000122	D-Glucose	5	3.824	m	100
+HMDB0000122	D-Glucose	6	3.889	dd	100
+HMDB0000122	D-Glucose	7	4.634	d	100
+HMDB0000122	D-Glucose	8	5.223	d	100
+HMDB0000169	D-Mannose			metabolite	30
+HMDB0000169	D-Mannose	0	3.370	ddd	100
+HMDB0000169	D-Mannose	1	3.564	t	100
+HMDB0000169	D-Mannose	2	3.649	m	100
+HMDB0000169	D-Mannose	3	3.739	m	100
+HMDB0000169	D-Mannose	4	3.799	m	100
+HMDB0000169	D-Mannose	5	3.842	m	100
+HMDB0000169	D-Mannose	6	3.883	dd	100
+HMDB0000169	D-Mannose	7	3.923	m	100
+HMDB0000169	D-Mannose	8	5.172	d	100
+HMDB0000087	Dimethylamine			metabolite	50
+HMDB0000087	Dimethylamine	0	2.500	s	100
+HMDB0000142	Formic acid			metabolite	100
+HMDB0000142	Formic acid	0	8.440	s	100
+HMDB0000123	Glycine			metabolite	5
+HMDB0000123	Glycine	0	3.540	s	100
+HMDB0000161	L-Alanine			metabolite	100
+HMDB0000161	L-Alanine	0	1.470	d	100
+HMDB0000161	L-Alanine	1	3.770	q	100
+HMDB0000148	L-Glutamic acid			metabolite	10
+HMDB0000148	L-Glutamic acid	0	2.040	m	100
+HMDB0000148	L-Glutamic acid	1	2.119	m	100
+HMDB0000148	L-Glutamic acid	2	2.341	m	100
+HMDB0000148	L-Glutamic acid	3	3.748	dd	100
+HMDB0000641	L-Glutamine			metabolite	100
+HMDB0000641	L-Glutamine	0	2.125	m	100
+HMDB0000641	L-Glutamine	1	2.446	m	100
+HMDB0000641	L-Glutamine	2	3.766	t	100
+HMDB0000172	L-Isoleucine			metabolite	25
+HMDB0000172	L-Isoleucine	0	0.926	t	100
+HMDB0000172	L-Isoleucine	1	0.997	d	100
+HMDB0000172	L-Isoleucine	2	1.248	m	50
+HMDB0000172	L-Isoleucine	3	1.457	m	100
+HMDB0000172	L-Isoleucine	4	1.968	m	100
+HMDB0000172	L-Isoleucine	5	3.661	d	100
+HMDB0000190	L-Lactic acid			metabolite	100
+HMDB0000190	L-Lactic acid	0	1.320	d	100
+HMDB0000190	L-Lactic acid	1	4.100	q	100
+HMDB0000687	L-Leucine			metabolite	100
+HMDB0000687	L-Leucine	0	0.948	t	100
+HMDB0000687	L-Leucine	1	1.700	m	100
+HMDB0000687	L-Leucine	2	3.722	m	100
+HMDB0000158	L-Tyrosine			metabolite	70
+HMDB0000158	L-Tyrosine	0	3.024	dd	100
+HMDB0000158	L-Tyrosine	1	3.170	dd	100
+HMDB0000158	L-Tyrosine	2	3.921	dd	100
+HMDB0000158	L-Tyrosine	3	6.877	m	100
+HMDB0000158	L-Tyrosine	4	7.170	m	100
+HMDB0000883	L-Valine			metabolite	100
+HMDB0000883	L-Valine	0	0.976	d	100
+HMDB0000883	L-Valine	1	1.029	d	100
+HMDB0000883	L-Valine	2	2.261	m	100
+HMDB0000883	L-Valine	3	3.601	d	100
+HMDB0000765	Mannitol			metabolite	100
+HMDB0000765	Mannitol	0	3.649	dd	100
+HMDB0000765	Mannitol	1	3.729	m	100
+HMDB0000765	Mannitol	2	3.771	d	100
+HMDB0000765	Mannitol	3	3.840	dd	100
+HMDB0001875	Methanol			metabolite	70
+HMDB0001875	Methanol	0	3.340	s	100
+HMDB0000243	Pyruvic acid			metabolite	100
+HMDB0000243	Pyruvic acid	0	2.460	s	100
+HMDB0000254	Succinic acid			metabolite	100
+HMDB0000254	Succinic acid	0	2.390	s	100
+HMDB0000251	Taurine			metabolite	20
+HMDB0000251	Taurine	0	3.250	t	100
+HMDB0000251	Taurine	1	3.420	t	100
+HMDB0000294	Urea			metabolite	100
+HMDB0000294	Urea	0	5.780	br. s.	100
+HMDB0000211	myo-Inositol			metabolite	40
+HMDB0000211	myo-Inositol	0	3.268	t	100
+HMDB0000211	myo-Inositol	1	3.524	dd	100
+HMDB0000211	myo-Inositol	2	3.613	t	100
+HMDB0000211	myo-Inositol	3	4.053	t	100
+HMDB0006088	scyllo-Inositol			metabolite	80
+HMDB0006088	scyllo-Inositol	0	3.610	dd	100
+HMDB0006088	scyllo-Inositol	1	3.520	dd	100
+HMDB0006088	scyllo-Inositol	2	3.340	s	100
+HMDB0000011	3-Hydroxybutyric acid			metabolite	55
+HMDB0000011	3-Hydroxybutyric acid	0	1.204	d	100
+HMDB0000011	3-Hydroxybutyric acid	1	2.326	dd	100
+HMDB0000011	3-Hydroxybutyric acid	2	2.402	dd	100
+HMDB0000011	3-Hydroxybutyric acid	3	4.160	dt	100
+HMDB0000042	Acetic acid			metabolite	100
+HMDB0000042	Acetic acid	0	1.910	s	100
+HMDB0000060	Acetoacetic acid			metabolite	100
+HMDB0000060	Acetoacetic acid	0	2.270	s	100
+HMDB0000060	Acetoacetic acid	1	3.430	s	100
+HMDB0001659	Acetone			metabolite	100
+HMDB0001659	Acetone	0	2.220	s	100
+HMDB0000043	Betaine			metabolite	2
+HMDB0000043	Betaine	0	3.890	s	100
+HMDB0000043	Betaine	1	3.250	s	100
+HMDB0000097	Choline			metabolite	100
+HMDB0000097	Choline	0	3.189	s	100
+HMDB0000097	Choline	1	3.507	dd	100
+HMDB0000097	Choline	2	4.056	ddd	100
+HMDB0000094	Citric acid			metabolite	100
+HMDB0000094	Citric acid	0	2.650	d	100
+HMDB0000094	Citric acid	1	2.530	d	100
+HMDB0000904	Citrulline			metabolite	100
+HMDB0000904	Citrulline	0	1.560	m	100
+HMDB0000904	Citrulline	1	1.870	m	100
+HMDB0000904	Citrulline	2	3.140	q	100
+HMDB0000904	Citrulline	3	3.740	dd	100
+HMDB0000092	Dimethylglycine			metabolite	100
+HMDB0000092	Dimethylglycine	0	2.910	s	100
+HMDB0000092	Dimethylglycine	1	3.710	s	100
+HMDB0000112	gamma-Aminobutyric acid			metabolite	100
+HMDB0000112	gamma-Aminobutyric acid	0	1.890	m	100
+HMDB0000112	gamma-Aminobutyric acid	1	2.280	t	100
+HMDB0000112	gamma-Aminobutyric acid	2	3.000	t	100
+HMDB0000132	Glycerol			metabolite	100
+HMDB0000132	Glycerol	0	7.650	s	100
+HMDB0000128	Guanidoacetic acid			metabolite	100
+HMDB0000128	Guanidoacetic acid	0	3.780	s	100
+HMDB0001873	Isobutyric acid			metabolite	120
+HMDB0001873	Isobutyric acid	0	1.210	d	100
+HMDB0001873	Isobutyric acid	1	2.590	m	100
+HMDB0000517	L-Arginine			metabolite	100
+HMDB0000517	L-Arginine	0	1.680	m	100
+HMDB0000517	L-Arginine	1	1.900	m	100
+HMDB0000517	L-Arginine	2	3.230	t	100
+HMDB0000517	L-Arginine	3	3.760	t	100
+HMDB0000168	L-Asparagine			metabolite	100
+HMDB0000168	L-Asparagine	0	4.000	dd	100
+HMDB0000168	L-Asparagine	1	2.940	m	100
+HMDB0000168	L-Asparagine	2	2.840	m	100
+HMDB0000191	L-Aspartic acid			metabolite	100
+HMDB0000191	L-Aspartic acid	0	2.660	dd	100
+HMDB0000191	L-Aspartic acid	1	2.660	dd	100
+HMDB0000191	L-Aspartic acid	2	2.800	dd	100
+HMDB0000191	L-Aspartic acid	3	2.800	dd	100
+HMDB0000191	L-Aspartic acid	4	3.890	dd	100
+HMDB0000191	L-Aspartic acid	5	3.890	dd	100
+HMDB0000174	L-Fucose			metabolite	100
+HMDB0000174	L-Fucose	0	5.210	d	100
+HMDB0000174	L-Fucose	1	4.560	d	100
+HMDB0000174	L-Fucose	2	4.200	q	100
+HMDB0000174	L-Fucose	3	3.860	dd	100
+HMDB0000174	L-Fucose	4	3.790	m	100
+HMDB0000174	L-Fucose	5	3.640	dd	100
+HMDB0000174	L-Fucose	6	3.450	dd	100
+HMDB0000174	L-Fucose	7	1.250	d	100
+HMDB0000174	L-Fucose	8	1.210	d	100
+HMDB0000177	L-Histidine			metabolite	100
+HMDB0000177	L-Histidine	0	3.160	dd	100
+HMDB0000177	L-Histidine	1	3.230	dd	100
+HMDB0000177	L-Histidine	2	3.980	dd	100
+HMDB0000177	L-Histidine	3	7.090	d	100
+HMDB0000177	L-Histidine	4	7.900	d	100
+HMDB0000696	L-Methionine			metabolite	100
+HMDB0000696	L-Methionine	0	2.157	m	100
+HMDB0000696	L-Methionine	1	2.631	t	100
+HMDB0000696	L-Methionine	2	3.851	dd	100
+HMDB0000159	L-Phenylalanine			metabolite	100
+HMDB0000159	L-Phenylalanine	0	3.190	m	100
+HMDB0000159	L-Phenylalanine	1	3.980	dd	100
+HMDB0000159	L-Phenylalanine	2	7.320	d	100
+HMDB0000159	L-Phenylalanine	3	7.360	m	100
+HMDB0000159	L-Phenylalanine	4	7.420	m	100
+HMDB0000162	L-Proline			metabolite	100
+HMDB0000162	L-Proline	0	1.990	m	100
+HMDB0000162	L-Proline	1	2.060	m	100
+HMDB0000162	L-Proline	2	2.340	m	100
+HMDB0000162	L-Proline	3	3.330	dt	100
+HMDB0000162	L-Proline	4	3.410	dt	100
+HMDB0000162	L-Proline	5	4.120	dd	100
+HMDB0000187	L-Serine			metabolite	100
+HMDB0000187	L-Serine	0	3.832	dd	100
+HMDB0000187	L-Serine	1	3.958	m	100
+HMDB0000167	L-Threonine			metabolite	100
+HMDB0000167	L-Threonine	0	1.316	d	100
+HMDB0000167	L-Threonine	1	3.575	d	100
+HMDB0000167	L-Threonine	2	4.244	m	100
+HMDB0000929	L-Tryptophan			metabolite	100
+HMDB0000929	L-Tryptophan	0	3.292	dd	100
+HMDB0000929	L-Tryptophan	1	3.472	dd	100
+HMDB0000929	L-Tryptophan	2	4.046	dd	100
+HMDB0000929	L-Tryptophan	3	7.194	m	100
+HMDB0000929	L-Tryptophan	4	7.274	m	100
+HMDB0000929	L-Tryptophan	5	7.310	s	100
+HMDB0000929	L-Tryptophan	6	7.531	d	100
+HMDB0000929	L-Tryptophan	7	7.723	d	100
+HMDB0000156	Malic acid			metabolite	100
+HMDB0000156	Malic acid	0	2.350	dd	100
+HMDB0000156	Malic acid	1	2.660	dd	100
+HMDB0000156	Malic acid	2	4.290	dd	100
+HMDB0000812	N-Acetyl-L-aspartic acid			metabolite	100
+HMDB0000812	N-Acetyl-L-aspartic acid	0	7.930	d	100
+HMDB0000812	N-Acetyl-L-aspartic acid	1	4.400	ddd	100
+HMDB0000812	N-Acetyl-L-aspartic acid	2	2.700	dd	100
+HMDB0000812	N-Acetyl-L-aspartic acid	3	2.510	dd	100
+HMDB0000812	N-Acetyl-L-aspartic acid	4	2.030	s	100
+HMDB0001067	N-Acetylaspartylglutamic acid			metabolite	100
+HMDB0001067	N-Acetylaspartylglutamic acid	0	1.970	m	100
+HMDB0001067	N-Acetylaspartylglutamic acid	1	2.170	m	100
+HMDB0001067	N-Acetylaspartylglutamic acid	2	2.400	t	100
+HMDB0001067	N-Acetylaspartylglutamic acid	3	2.700	dd	100
+HMDB0001067	N-Acetylaspartylglutamic acid	4	2.820	dd	100
+HMDB0001067	N-Acetylaspartylglutamic acid	5	4.430	dd	100
+HMDB0001067	N-Acetylaspartylglutamic acid	6	4.740	dd	100
+HMDB0000230	N-Acetylneuraminic acid			metabolite	100
+HMDB0000230	N-Acetylneuraminic acid	0	1.820	t	100
+HMDB0000230	N-Acetylneuraminic acid	1	2.050	s	100
+HMDB0000230	N-Acetylneuraminic acid	2	2.210	dd	100
+HMDB0000230	N-Acetylneuraminic acid	3	3.520	d	100
+HMDB0000230	N-Acetylneuraminic acid	4	3.610	dd	100
+HMDB0000230	N-Acetylneuraminic acid	5	3.750	m	100
+HMDB0000230	N-Acetylneuraminic acid	6	3.840	dd	100
+HMDB0000230	N-Acetylneuraminic acid	7	3.900	q	100
+HMDB0000230	N-Acetylneuraminic acid	8	3.980	d	100
+HMDB0000230	N-Acetylneuraminic acid	9	4.030	m	100
+HMDB0000214	Ornithine			metabolite	100
+HMDB0000214	Ornithine	0	1.727	m	100
+HMDB0000214	Ornithine	1	1.826	m	100
+HMDB0000214	Ornithine	2	1.933	m	100
+HMDB0000214	Ornithine	3	3.046	t	100
+HMDB0000214	Ornithine	4	3.774	t	100
+HMDB0001565	Phosphorylcholine			metabolite	100
+HMDB0001565	Phosphorylcholine	0	3.215	s	100
+HMDB0001565	Phosphorylcholine	1	3.580	t	100
+HMDB0001565	Phosphorylcholine	2	4.145	dddd	100
+HMDB0000272	Phosphoserine			metabolite	100
+HMDB0000272	Phosphoserine	0	3.968	ddd	100
+HMDB0000272	Phosphoserine	1	4.095	t	100
+HMDB0000272	Phosphoserine	2	4.116	t	100
+HMDB0000272	Phosphoserine	3	4.199	dd	100
+HMDB0000272	Phosphoserine	4	4.219	dd	100
+HMDB0000267	Pyroglutamic acid			metabolite	100
+HMDB0000267	Pyroglutamic acid	0	2.020	m	100
+HMDB0000267	Pyroglutamic acid	1	2.390	m	100
+HMDB0000267	Pyroglutamic acid	2	2.500	m	100
+HMDB0000267	Pyroglutamic acid	3	4.170	dd	100
+HMDB0000232	Quinolinic acid			metabolite	100
+HMDB0000232	Quinolinic acid	0	7.430	dd	100
+HMDB0000232	Quinolinic acid	1	7.430	dd	100
+HMDB0000232	Quinolinic acid	2	8.000	dd	100
+HMDB0000232	Quinolinic acid	3	8.000	dd	100
+HMDB0000232	Quinolinic acid	4	8.440	dd	100
+HMDB0000232	Quinolinic acid	5	8.440	dd	100
+HMDB0000925	Trimethylamine N-oxide			metabolite	100
+HMDB0000925	Trimethylamine N-oxide	0	3.250	s	100
+HMDB0000292	Xanthine			metabolite	100
+HMDB0000292	Xanthine	0	7.890	s	100
+HMDB0000023	(S)-3-Hydroxyisobutyric acid			metabolite	100
+HMDB0000023	(S)-3-Hydroxyisobutyric acid	0	1.114	d	100
+HMDB0000023	(S)-3-Hydroxyisobutyric acid	1	2.649	m	100
+HMDB0000023	(S)-3-Hydroxyisobutyric acid	2	3.683	m	100
+HMDB0001857	1,3-Dimethyluric acid			metabolite	100
+HMDB0001857	1,3-Dimethyluric acid	0	3.298	s	100
+HMDB0001857	1,3-Dimethyluric acid	1	3.428	s	100
+HMDB0002712	1,5-Anhydrosorbitol			metabolite	100
+HMDB0002712	1,5-Anhydrosorbitol	0	3.970	dd	100
+HMDB0002712	1,5-Anhydrosorbitol	1	3.870	d	100
+HMDB0002712	1,5-Anhydrosorbitol	2	3.680	dd	100
+HMDB0002712	1,5-Anhydrosorbitol	3	3.580	m	100
+HMDB0002712	1,5-Anhydrosorbitol	4	3.430	m	100
+HMDB0002712	1,5-Anhydrosorbitol	5	3.340	m	100
+HMDB0002712	1,5-Anhydrosorbitol	6	3.260	t	100
+HMDB0000001	1-Methylhistidine			metabolite	100
+HMDB0000001	1-Methylhistidine	0	7.670	s	100
+HMDB0000001	1-Methylhistidine	1	7.000	s	100
+HMDB0000001	1-Methylhistidine	2	3.960	dd	100
+HMDB0000001	1-Methylhistidine	3	3.680	s	100
+HMDB0000001	1-Methylhistidine	4	3.160	dd	100
+HMDB0000001	1-Methylhistidine	5	3.070	dd	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid			metabolite	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid	0	0.858	t	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid	1	1.287	m	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid	2	1.432	m	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid	3	2.153	m	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid	4	5.800	d	100
+HMDB0000392	2-Hydroxy-3-methylbutyric acid	5	6.646	dt	100
+HMDB0000008	2-Hydroxybutyric acid			metabolite	100
+HMDB0000008	2-Hydroxybutyric acid	0	0.886	t	100
+HMDB0000008	2-Hydroxybutyric acid	1	1.641	m	100
+HMDB0000008	2-Hydroxybutyric acid	2	1.734	m	100
+HMDB0000008	2-Hydroxybutyric acid	3	4.000	dd	100
+HMDB0000407	3-Hydroxyisovaleric acid			metabolite	100
+HMDB0000407	3-Hydroxyisovaleric acid	0	0.820	d	100
+HMDB0000407	3-Hydroxyisovaleric acid	1	0.950	d	100
+HMDB0000407	3-Hydroxyisovaleric acid	2	2.010	m	100
+HMDB0000407	3-Hydroxyisovaleric acid	3	3.840	d	100
+HMDB0000491	3-Methyl-2-oxovaleric acid			metabolite	100
+HMDB0000491	3-Methyl-2-oxovaleric acid	0	0.900	t	100
+HMDB0000491	3-Methyl-2-oxovaleric acid	1	1.100	d	100
+HMDB0000491	3-Methyl-2-oxovaleric acid	2	1.460	m	100
+HMDB0000491	3-Methyl-2-oxovaleric acid	3	1.700	m	100
+HMDB0000491	3-Methyl-2-oxovaleric acid	4	2.930	m	100
+HMDB0000479	3-Methylhistidine			metabolite	100
+HMDB0000479	3-Methylhistidine	0	7.920	s	100
+HMDB0000479	3-Methylhistidine	1	7.050	s	100
+HMDB0000479	3-Methylhistidine	2	3.930	dd	100
+HMDB0000479	3-Methylhistidine	3	3.700	s	100
+HMDB0000479	3-Methylhistidine	4	3.240	m	100
+HMDB0000511	Capric acid			metabolite	100
+HMDB0000511	Capric acid	0	0.850	br. s.	100
+HMDB0000511	Capric acid	1	1.270	br. s.	100
+HMDB0000511	Capric acid	2	1.530	br. s.	100
+HMDB0000511	Capric acid	3	2.160	br. s.	100
+HMDB0000660	D-Fructose			metabolite	100
+HMDB0000660	D-Fructose	0	3.577	m	100
+HMDB0000660	D-Fructose	1	3.695	m	100
+HMDB0000660	D-Fructose	2	3.823	m	100
+HMDB0000660	D-Fructose	3	3.903	dd	100
+HMDB0000660	D-Fructose	4	4.005	m	100
+HMDB0000660	D-Fructose	5	4.029	dd	100
+HMDB0000660	D-Fructose	6	4.118	m	100
+HMDB0001311	D-Lactic acid			metabolite	100
+HMDB0001311	D-Lactic acid	0	1.400	d	100
+HMDB0000149	Ethanolamine			metabolite	100
+HMDB0000149	Ethanolamine	0	3.130	d	100
+HMDB0000149	Ethanolamine	1	3.810	d	100
+HMDB0000134	Fumaric acid			metabolite	100
+HMDB0000134	Fumaric acid	0	6.510	s	100
+HMDB0000107	Galactitol			metabolite	100
+HMDB0000107	Galactitol	0	3.680	m	100
+HMDB0000107	Galactitol	1	3.680	m	100
+HMDB0000107	Galactitol	2	3.970	t	100
+HMDB0000107	Galactitol	3	3.970	t	100
+HMDB0000086	Glycerophosphocholine			metabolite	100
+HMDB0000086	Glycerophosphocholine	0	3.200	s	100
+HMDB0000086	Glycerophosphocholine	1	3.630	m	100
+HMDB0000086	Glycerophosphocholine	2	3.900	m	100
+HMDB0000086	Glycerophosphocholine	3	4.300	m	100
+HMDB0000115	Glycolic acid			metabolite	100
+HMDB0000115	Glycolic acid	0	3.940	s	100
+HMDB0000870	Histamine			metabolite	100
+HMDB0000870	Histamine	0	3.030	m	100
+HMDB0000870	Histamine	1	3.290	t	100
+HMDB0000870	Histamine	2	7.140	s	100
+HMDB0000870	Histamine	3	7.990	s	100
+HMDB0000157	Hypoxanthine			metabolite	100
+HMDB0000157	Hypoxanthine	0	8.170	s	100
+HMDB0000157	Hypoxanthine	1	8.200	s	100
+HMDB0000718	Isovaleric acid			metabolite	100
+HMDB0000718	Isovaleric acid	0	0.900	d	100
+HMDB0000718	Isovaleric acid	1	1.940	dq	100
+HMDB0000718	Isovaleric acid	2	2.050	d	100
+HMDB0000201	L-Acetylcarnitine			metabolite	100
+HMDB0000201	L-Acetylcarnitine	0	2.130	s	100
+HMDB0000201	L-Acetylcarnitine	1	2.480	dd	100
+HMDB0000201	L-Acetylcarnitine	2	2.610	dd	100
+HMDB0000201	L-Acetylcarnitine	3	3.180	s	100
+HMDB0000201	L-Acetylcarnitine	4	3.610	d	100
+HMDB0000201	L-Acetylcarnitine	5	3.820	dd	100
+HMDB0000201	L-Acetylcarnitine	6	5.570	q	100
+HMDB0000691	Malonic acid			metabolite	100
+HMDB0000691	Malonic acid	0	3.110	s	100
+HMDB0000202	Methylmalonic acid			metabolite	100
+HMDB0000202	Methylmalonic acid	0	1.230	d	100
+HMDB0000202	Methylmalonic acid	1	3.160	q	100
+HMDB0001844	Methylsuccinic acid			metabolite	100
+HMDB0001844	Methylsuccinic acid	0	1.073	d	100
+HMDB0001844	Methylsuccinic acid	1	2.112	dd	100
+HMDB0001844	Methylsuccinic acid	2	2.514	dd	100
+HMDB0001844	Methylsuccinic acid	3	2.614	m	100
+HMDB0000223	Oxalacetic acid			metabolite	100
+HMDB0000223	Oxalacetic acid	0	2.380	s	100
+HMDB0000208	Oxoglutaric acid			metabolite	100
+HMDB0000208	Oxoglutaric acid	0	2.428	t	100
+HMDB0000208	Oxoglutaric acid	1	2.996	t	100
+HMDB0000237	Propionic acid			metabolite	600
+HMDB0000237	Propionic acid	0	1.040	t	100
+HMDB0000237	Propionic acid	1	2.170	q	100
+HMDB0001414	Putrescine			metabolite	100
+HMDB0001414	Putrescine	0	1.750	m	100
+HMDB0001414	Putrescine	1	3.040	t	100
+HMDB0000943	Threonic acid			metabolite	100
+HMDB0000943	Threonic acid	0	3.620	dd	100
+HMDB0000943	Threonic acid	1	3.690	dd	100
+HMDB0000943	Threonic acid	2	3.980	m	100
+HMDB0000943	Threonic acid	3	4.060	d	100
+HMDB0000072	cis-Aconitic acid			metabolite	100
+HMDB0000072	cis-Aconitic acid	0	3.430	d	100
+HMDB0000072	cis-Aconitic acid	1	6.580	s	100
+HMDB0001859	Acetaminophen			metabolite	100
+HMDB0001859	Acetaminophen	0	1.970	s	100
+HMDB0001859	Acetaminophen	1	6.660	d	100
+HMDB0001859	Acetaminophen	2	7.320	d	100
+HMDB0001859	Acetaminophen	3	9.110	s	100
+HMDB0001859	Acetaminophen	4	9.630	s	100
+HMDB0000474	Butanone			metabolite	100
+HMDB0000474	Butanone	0	1.060	t	100
+HMDB0000474	Butanone	1	2.140	s	100
+HMDB0000474	Butanone	2	2.460	q	100
+HMDB0001847	Caffeine			metabolite	100
+HMDB0001847	Caffeine	0	7.510	s	100
+HMDB0001847	Caffeine	1	3.590	s	100
+HMDB0001847	Caffeine	2	4.000	s	100
+HMDB0001847	Caffeine	3	3.410	s	100
+HMDB0004983	Dimethyl sulfone			metabolite	100
+HMDB0004983	Dimethyl sulfone	0	3.138	s	100
+HMDB0000108	Ethanol			metabolite	100
+HMDB0000108	Ethanol	0	1.170	t	100
+HMDB0000108	Ethanol	1	3.650	q	100
+HMDB0000863	Isopropyl alcohol			metabolite	100
+HMDB0000863	Isopropyl alcohol	0	1.162	d	100
+HMDB0000863	Isopropyl alcohol	1	4.012	m	100
+HMDB0006478	Isovaleraldehyde			metabolite	100
+HMDB0006478	Isovaleraldehyde	0	0.940	d	100
+HMDB0006478	Isovaleraldehyde	1	2.120	m	100
+HMDB0006478	Isovaleraldehyde	2	2.390	dd	100
+HMDB0006478	Isovaleraldehyde	3	9.650	t	100
+HMDB0001881	Propylene glycol			metabolite	100
+HMDB0001881	Propylene glycol	0	1.130	d	100
+HMDB0001881	Propylene glycol	1	3.434	dd	100
+HMDB0001881	Propylene glycol	2	3.537	dd	100
+HMDB0001881	Propylene glycol	3	3.870	m	100

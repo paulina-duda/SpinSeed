@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSF-SpinSeed: Interactive Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="./spinseed-favicon.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="./spinseed-favicon.png" />
+    <link rel="icon" type="image/png" sizes="128x128" href="./spinseed-favicon.png" />
+    <link rel="icon" type="image/png" sizes="256x256" href="./spinseed-favicon.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./spinseed-favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./spinseed-favicon.png" />
+    <link rel="stylesheet" href="./styles.css?v=3" />
+    <script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero-text">
+          <div class="badge">CSF-SpinSeed</div>
+          <h1>Interactive Explorer</h1>
+          <p>
+            An interactive web-based explorer for qualitative inspection of individual
+            simulated CSF spectra.
+          </p>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" type="button">Light mode</button>
+      </header>
+
+      <section class="grid">
+        <aside class="panel">
+          <h2>Generate</h2>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-count">Spectra (max 10)</label>
+              <button class="help-btn" type="button" data-help="How many spectra to synthesize in one batch (1–10).">?</button>
+            </div>
+            <input id="gen-count" type="number" min="1" max="10" value="5" />
+            <div class="help-text">How many spectra to synthesize in one batch (1–10).</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-seed">Seed</label>
+              <button class="help-btn" type="button" data-help="Random seed for reproducibility. Same seed => same spectra.">?</button>
+            </div>
+            <input id="gen-seed" type="number" value="12345" />
+            <div class="help-text">Random seed for reproducibility. Same seed => same spectra.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-ppm-min">PPM min</label>
+              <button class="help-btn" type="button" data-help="Lower bound of the ppm axis used in simulation.">?</button>
+            </div>
+            <input id="gen-ppm-min" type="number" step="0.01" value="-0.5" />
+            <div class="help-text">Lower bound of the ppm axis used in simulation.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-ppm-max">PPM max</label>
+              <button class="help-btn" type="button" data-help="Upper bound of the ppm axis used in simulation.">?</button>
+            </div>
+            <input id="gen-ppm-max" type="number" step="0.01" value="4.3" />
+            <div class="help-text">Upper bound of the ppm axis used in simulation.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-npoints">Points</label>
+              <button class="help-btn" type="button" data-help="Number of samples along the ppm axis. Higher => smoother but heavier.">?</button>
+            </div>
+            <input id="gen-npoints" type="number" min="2048" max="120000" value="30000" />
+            <div class="help-text">Number of samples along the ppm axis. Higher => smoother but heavier.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-downsample">Downsample (export)</label>
+              <button class="help-btn" type="button" data-help="Keep every Nth point when sending to the browser to reduce size.">?</button>
+            </div>
+            <input id="gen-downsample" type="number" min="1" max="20" value="2" />
+            <div class="help-text">Keep every Nth point when sending to the browser to reduce size.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-noise">Noise level</label>
+              <button class="help-btn" type="button" data-help="Gaussian noise added to the simulated spectrum.">?</button>
+            </div>
+            <input id="gen-noise" type="number" step="0.00001" value="0.00008" />
+            <div class="help-text">Gaussian noise added to the simulated spectrum.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-shift">Random shift (ppm)</label>
+              <button class="help-btn" type="button" data-help="Random ppm jitter applied to each signal.">?</button>
+            </div>
+            <input id="gen-shift" type="number" step="0.001" value="0.005" />
+            <div class="help-text">Random ppm jitter applied to each signal.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-gamma-min">Gamma min</label>
+              <button class="help-btn" type="button" data-help="Lower bound for Lorentzian broadening.">?</button>
+            </div>
+            <input id="gen-gamma-min" type="number" step="0.00001" value="0.00012" />
+            <div class="help-text">Lower bound for Lorentzian broadening.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-gamma-max">Gamma max</label>
+              <button class="help-btn" type="button" data-help="Upper bound for Lorentzian broadening.">?</button>
+            </div>
+            <input id="gen-gamma-max" type="number" step="0.00001" value="0.0006" />
+            <div class="help-text">Upper bound for Lorentzian broadening.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-sigma-min">Sigma min</label>
+              <button class="help-btn" type="button" data-help="Lower bound for Gaussian broadening.">?</button>
+            </div>
+            <input id="gen-sigma-min" type="number" step="0.0001" value="0.0013" />
+            <div class="help-text">Lower bound for Gaussian broadening.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-sigma-max">Sigma max</label>
+              <button class="help-btn" type="button" data-help="Upper bound for Gaussian broadening.">?</button>
+            </div>
+            <input id="gen-sigma-max" type="number" step="0.0001" value="0.0019" />
+            <div class="help-text">Upper bound for Gaussian broadening.</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-freq">SFO1 / freq MHz</label>
+              <button class="help-btn" type="button" data-help="Spectrometer frequency in MHz (SFO1).">?</button>
+            </div>
+            <input id="gen-freq" type="number" step="0.001" value="500.242" />
+            <div class="help-text">Spectrometer frequency in MHz (SFO1).</div>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="gen-ref-amp">TSP target amplitude</label>
+              <button class="help-btn" type="button" data-help="Final scaled height of TSP peak after normalization.">?</button>
+            </div>
+            <input id="gen-ref-amp" type="number" step="10000" value="1000000" />
+            <div class="help-text">Final scaled height of TSP peak after normalization.</div>
+          </div>
+          <div class="field checkbox">
+            <input id="gen-use-profiles" type="checkbox" checked />
+            <label for="gen-use-profiles">Use synthetic profiles</label>
+          </div>
+          <button id="gen-run" class="primary">Generate & Load</button>
+          <div id="gen-status" class="status muted">Idle</div>
+
+          <h2>View Controls</h2>
+          <div class="field">
+            <div class="label-row">
+              <label for="spectrum-select">Spectrum</label>
+              <button class="help-btn" type="button" data-help="Select which spectrum to display.">?</button>
+            </div>
+            <select id="spectrum-select"></select>
+            <div class="help-text">Select which spectrum to display.</div>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="normalize-mode">Normalize</label>
+              <button class="help-btn" type="button" data-help="Optional normalization applied for display only.">?</button>
+            </div>
+            <select id="normalize-mode">
+              <option value="none">None</option>
+              <option value="max">Max = 1</option>
+              <option value="area">Area = 1</option>
+            </select>
+            <div class="help-text">Optional normalization applied for display only.</div>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="smooth-window">Smoothing (moving average)</label>
+              <button class="help-btn" type="button" data-help="Display smoothing; does not change raw data.">?</button>
+            </div>
+            <input id="smooth-window" type="range" min="1" max="31" step="2" value="1" />
+            <div class="row">
+              <span id="smooth-window-label">1</span>
+              <span class="muted">points</span>
+            </div>
+            <div class="help-text">Display smoothing; does not change raw data.</div>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label>PPM window</label>
+              <button class="help-btn" type="button" data-help="Zoom view range (min/max ppm).">?</button>
+            </div>
+            <div class="row">
+              <input id="ppm-min" type="number" step="0.01" value="-1.0" />
+              <input id="ppm-max" type="number" step="0.01" value="11.0" />
+            </div>
+            <div class="help-text">Zoom view range (min/max ppm).</div>
+          </div>
+
+          <div class="field checkbox">
+            <input id="toggle-water" type="checkbox" />
+            <label for="toggle-water">Show water line (4.7 ppm)</label>
+          </div>
+        </aside>
+
+        <main class="panel">
+          <div id="plot-placeholder" class="plot-placeholder">
+            <h3>Generate spectra first</h3>
+            <p>Set parameters on the left, then click <strong>Generate & Load</strong>.</p>
+          </div>
+          <div id="water-plot-wrap" class="water-wrap hidden">
+            <div id="water-title" class="water-title">Water base (4.2–5.5 ppm)</div>
+            <div id="water-plot" class="plot water"></div>
+          </div>
+          <div id="plot" class="plot hidden"></div>
+          <section class="meta-block">
+            <h2>Metadata</h2>
+            <div id="meta-summary" class="meta-box">
+              <p class="muted">Load a dataset to view metadata.</p>
+            </div>
+
+            <h2>Metabolites</h2>
+            <div id="meta-panel" class="hidden">
+              <div class="field">
+                <div class="label-row">
+                  <label for="spectrum-select-right">Spectrum</label>
+                  <button class="help-btn" type="button" data-help="Choose which spectrum to inspect.">?</button>
+                </div>
+                <select id="spectrum-select-right"></select>
+                <div class="help-text">Choose which spectrum to inspect.</div>
+              </div>
+              <div id="meta-metabolites" class="meta-table">
+                <p class="muted">No metabolites loaded.</p>
+              </div>
+            </div>
+          </section>
+        </main>
+      </section>
+    </div>
+
+    <script src="./app.js?v=3"></script>
+  </body>
+</html>

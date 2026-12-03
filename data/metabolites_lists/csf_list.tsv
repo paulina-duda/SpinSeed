@@ -1,0 +1,41 @@
+hmdb_id	name	anchor	min_μM	max_μM	nH	shift_ppm	pka_1_kind	pka_1_value	pka_2_kind	pka_2_value
+TSP-d4	TSP-d4	0	1000.00	1000.00		0				
+HMDB0000190	L-Lactic acid	4.111	450.00	2840.00	4	0.003	pka_strongest_acidic	3.78	pka_strongest_basic	-3.7
+HMDB0000142	Formic acid	8.440	16.00	48.00	1	0.017	pka_strongest_acidic	4.27		
+HMDB0000158	L-Tyrosine	6.894	3.00	33.40	2	0.001	pka_strongest_acidic	2	pka_strongest_basic	9.19
+HMDB0000294	Urea	5.780	3000.00	5000.00	4	-0.002	pka_strongest_acidic	15.73	pka_strongest_basic	-2.4
+HMDB0000562	Creatinine	3.030	31.00	55.00	3	0.020	pka_strongest_acidic	9.21	pka_strongest_basic	4.96
+HMDB0000064	Creatine	3.020	31.00	57.00	58	0.022	pka_strongest_acidic	3.5	pka_strongest_basic	12.43
+HMDB0000161	L-Alanine	1.474	3.59	73.00	5	0.014	pka_strongest_acidic	2.47	pka_strongest_basic	9.48
+HMDB0000123	Glycine	3.540	3.20	7011.00	2	-0.026	pka_strongest_acidic	2.31	pka_strongest_basic	9.24
+HMDB0000251	Taurine	3.250	4.00	16.10	2	0.034	pka_strongest_acidic	-1.5	pka_strongest_basic	9.34
+HMDB0000094	Citric acid	2.540	110.00	590.00	49	0.018	pka_strongest_acidic	3.05	pka_strongest_basic	-4.2
+HMDB0000254	Succinic acid	2.393	1.00	260.00	93	0.002	pka_strongest_acidic	3.55		
+HMDB0000042	Acetic acid	1.910	31.00	171.00	3	0.013	pka_strongest_acidic	4.54		
+HMDB0000148	L-Glutamic acid	2.047	0.00	92.00	39	-0.005	pka_strongest_acidic	1.88	pka_strongest_basic	9.54
+HMDB0000641	L-Glutamine	2.132	228.00	810.00	2	0.000	pka_strongest_acidic	2.15	pka_strongest_basic	9.31
+HMDB0000243	Pyruvic acid	2.460	11.00	132.00	3	-0.081	pka_strongest_acidic	2.93	pka_strongest_basic	-9.6
+HMDB0001659	Acetone	2.220	0.00	182.00	6	0.018	pka_strongest_acidic	19.51	pka_strongest_basic	-7.2
+HMDB0000011	3-Hydroxybutyric acid	1.209	0.00	96.00	3	0.002	pka_strongest_acidic	4.41	pka_strongest_basic	-2.6
+HMDB0000060	Acetoacetic acid	2.270	0.00	38.50	3	0.012	pka_strongest_acidic	4.02	pka_strongest_basic	-7.5
+HMDB0000904	Citrulline	3.160	1.00	7.04	1	-0.002	pka_strongest_acidic	2.27	pka_strongest_basic	9.23
+HMDB0000097	Choline	3.189	2.00	4.00	66	0.018	pka_strongest_acidic	13.97	pka_strongest_basic	-3.2
+HMDB0000087	Dimethylamine	2.500	1.00	3.00	3	-0.004	pka_strongest_basic	10.52		
+HMDB0000172	L-Isoleucine	0.913	0.90	12.00	4	-0.010	pka_strongest_acidic	2.79	pka_strongest_basic	9.59
+HMDB0000687	L-Leucine	1.726	7.00	25.00	57	0.003	pka_strongest_acidic	2.79	pka_strongest_basic	9.52
+HMDB0000182	L-Lysine	3.016	18.00	37.20	19	0.003	pka_strongest_acidic	2.74	pka_strongest_basic	10.29
+HMDB0000159	L-Phenylalanine	7.310	2.00	28.00	2	-0.075	pka_strongest_acidic	2.47	pka_strongest_basic	9.45
+HMDB0000929	L-Tryptophan	7.524	0.90	28.60	1	-0.096	pka_strongest_acidic	2.46	pka_strongest_basic	9.41
+HMDB0000167	L-Threonine	1.309	9.47	58.20	59	-0.164	pka_strongest_acidic	2.21	pka_strongest_basic	9
+HMDB0000883	L-Valine	1.036	6.00	32.00	3	0.002	pka_strongest_acidic	2.72	pka_strongest_basic	9.6
+HMDB0000211	myo-Inositol	3.629	44.00	205.00	31	-0.001	pka_strongest_acidic	12.29	pka_strongest_basic	-3.6
+HMDB0006088	scyllo-Inositol	3.320	2.00	8.00	3	-0.037	pka_strongest_acidic	12.29	pka_strongest_basic	-3.6
+HMDB0000122	D-Glucose (alpha)	5.226	666.00	2534.00	5	0.008	pka_strongest_acidic	11.3	pka_strongest_basic	-3
+HMDB0000122	D-Glucose (beta)	5.226	1184.00	4506.00	8	0.008	pka_strongest_acidic	11.3	pka_strongest_basic	-3
+HMDB0000169	D-Mannose	3.352	0.00	0.00	1	-0.003	pka_strongest_acidic	11.3	pka_strongest_basic	-3
+HMDB0000765	Mannitol	3.664	2.80	7.30	21	0.009	pka_strongest_acidic	12.59	pka_strongest_basic	-3
+HMDB0001875	Methanol	3.340				0.025	pka_strongest_acidic	15.78	pka_strongest_basic	-2.5
+HMDB0001873	Isobutyric acid	1.210			1	-0.008	pka_strongest_acidic	4.86		
+HMDB0000174	L-Fucose	1.210			1	-0.021		
+HMDB0000202	Methylmalonic acid	1.230			1	-0.055	pka_strongest_acidic	3.07		
+HMDB0000043	Betaine	3.250	20.00	285.00	1	-0.004	pka_strongest_acidic	2.26		

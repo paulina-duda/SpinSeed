@@ -1,0 +1,549 @@
+{
+  "created_at": "2026-10-12T14:53:01Z",
+  "output_format": "hdf5",
+  "hdf5_output_path": "/home/paulina/Documents/Frameworks/data/SpinForge/outputs/csf_c2_12500_seed42/csf_c2_12500_seed42.h5",
+  "num_spectra": 12500,
+  "seed_rng": 42,
+  "parallel": true,
+  "rng_scheme": "parent-MT19937_signal-PCG64-v1",
+  "resolved_config": {
+    "num_spectra": 12500,
+    "seed_rng": 42,
+    "output_format": "hdf5",
+    "sqlite_db_path": "/home/paulina/Documents/Frameworks/data/SpinForge/outputs/csf_001.db",
+    "hdf5_output_path": "/home/paulina/Documents/Frameworks/data/SpinForge/outputs/csf_c2_12500_seed42/csf_c2_12500_seed42.h5",
+    "ppm_min": -1.0,
+    "ppm_max": 11.0,
+    "n_points": 30000,
+    "full_ppm_min": -1.0,
+    "full_ppm_max": 11.0,
+    "full_n_points": 30000,
+    "auto_adjust_n_points": true,
+    "freq_mhz": 500.2423461256,
+    "save_ppm_min": -2,
+    "save_ppm_max": 12,
+    "baseline_correct_before_save": false,
+    "baseline_fit_lam": "1.0e7",
+    "baseline_fit_p": 0.005,
+    "baseline_fit_iter": 10,
+    "plot_last_spectrum": false,
+    "gamma_range": [
+      0.00018,
+      0.00034
+    ],
+    "sigma_range": [
+      0.00128,
+      0.00155
+    ],
+    "shift_random": 0.003,
+    "intra_signal_shift_range": [
+      0.0,
+      0.0
+    ],
+    "noise_level": 5e-05,
+    "noise_colored_strength": 0.5,
+    "noise_colored_window": 31,
+    "partial_phase_chance": 0.0,
+    "max_phase_degs": 0.0,
+    "phase_distortion_spectrum_prob": 0.0,
+    "phase_distortion_very_mild_spectrum_prob": 0.2,
+    "phase_distortion_mild_spectrum_prob": 0.0,
+    "phase_distortion_normal_spectrum_prob": 0.1,
+    "phase_distortion_strong_spectrum_prob": 0.006,
+    "very_mild_partial_phase_chance": 0.03,
+    "very_mild_max_phase_degs": 1.2,
+    "very_mild_signal_phase_chance": 0.06,
+    "very_mild_signal_phase0_range": [
+      -1.2,
+      1.2
+    ],
+    "very_mild_signal_phase1_range": [
+      -3.0,
+      3.0
+    ],
+    "very_mild_global_phase0_range": [
+      -0.6,
+      0.6
+    ],
+    "very_mild_global_phase1_range": [
+      -1.5,
+      1.5
+    ],
+    "mild_partial_phase_chance": 0.0,
+    "mild_max_phase_degs": 0.0,
+    "mild_signal_phase_chance": 0.0,
+    "mild_signal_phase0_range": [
+      0.0,
+      0.0
+    ],
+    "mild_signal_phase1_range": [
+      0.0,
+      0.0
+    ],
+    "mild_global_phase0_range": [
+      0.0,
+      0.0
+    ],
+    "mild_global_phase1_range": [
+      0.0,
+      0.0
+    ],
+    "normal_partial_phase_chance": 0.12,
+    "normal_max_phase_degs": 5.5,
+    "normal_signal_phase_chance": 0.26,
+    "normal_signal_phase0_range": [
+      -9.0,
+      9.0
+    ],
+    "normal_signal_phase1_range": [
+      -28.0,
+      28.0
+    ],
+    "normal_global_phase0_range": [
+      -3.5,
+      3.5
+    ],
+    "normal_global_phase1_range": [
+      -10.0,
+      10.0
+    ],
+    "strong_partial_phase_chance": 0.1,
+    "strong_max_phase_degs": 5.5,
+    "strong_signal_phase_chance": 0.24,
+    "strong_signal_phase0_range": [
+      -9.0,
+      9.0
+    ],
+    "strong_signal_phase1_range": [
+      -28.0,
+      28.0
+    ],
+    "strong_global_phase0_range": [
+      -3.5,
+      3.5
+    ],
+    "strong_global_phase1_range": [
+      -10.0,
+      10.0
+    ],
+    "signal_phase_chance": 0.3,
+    "signal_phase0_range": [
+      -12.0,
+      12.0
+    ],
+    "signal_phase1_range": [
+      -40.0,
+      40.0
+    ],
+    "multiplet_artifact_spectrum_prob": 0.0,
+    "multiplet_artifact_signal_prob": 0.0,
+    "multiplet_phase0_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_phase1_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_subpeak_flip_prob": 0.0,
+    "multiplet_subpeak_flip_phase0_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_subpeak_flip_mode": "inner_pair",
+    "multiplet_flip_prob": 0.0,
+    "multiplet_flip_phase0_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_subpeak_balance_sigma": 0.0,
+    "multiplet_ripple_prob": 0.0,
+    "multiplet_ripple_amp_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_ripple_freq_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_ripple_width_range": [
+      0.0,
+      0.0
+    ],
+    "multiplet_artifact_min_peaks": 2,
+    "multiplet_artifact_name_whitelist": [],
+    "multiplet_artifact_hmdb_whitelist": [],
+    "multiplet_artifact_signal_whitelist": [],
+    "global_phase0_range": [
+      -5.0,
+      5.0
+    ],
+    "global_phase1_range": [
+      -18.0,
+      18.0
+    ],
+    "phase_pivot_ppm": 0.0,
+    "artifact_spectrum_prob": 0.0,
+    "artifact_count_range": [
+      1,
+      2
+    ],
+    "artifact_concentration_tsv": "metabolites_concentrations.tsv",
+    "artifact_spinbase_json_path": "data/spinbase/spinbase_1h.json",
+    "artifact_source_biospecimens": [
+      "Blood",
+      "Cerebrospinal Fluid (CSF)"
+    ],
+    "artifact_concentration_scale_range": [
+      0.25,
+      1.0
+    ],
+    "parallel": true,
+    "concentration_mode": "integral",
+    "use_nh_amplitude": false,
+    "normalize_peak_heights": false,
+    "standard_concentration": 1000000.0,
+    "standard_alias": "TSP-d4",
+    "reference_target_ppm": 0.0,
+    "reference_target_amp": 1000000,
+    "reference_window": 0.2,
+    "varian_reference_center_ppm": 0.6,
+    "varian_reference_fallback_window": 0.2,
+    "reference_scale_mode": "height",
+    "reference_target_concentration": null,
+    "reference_target_integral": null,
+    "spinbase_json_path": "data/spinbase/spinbase_hmdb_csf_detected_1h.json",
+    "metabolites_tsv_path": "data/metabolites_lists/csf_list.tsv",
+    "signal_manual_positions_tsv_path": "data/metabolites_lists/csf_signal_manual_positions.tsv",
+    "signal_manual_positions_high_tsv_path": "",
+    "manual_concentration_scales_tsv_path": "data/metabolites_lists/csf_manual_concentration_scales.tsv",
+    "constraints_yaml_path": "data/metabolites_lists/csf_constraints.yaml",
+    "panel_mode": "multi_panel",
+    "panel_core_tsv_path": "data/metabolites_lists/csf_panel_core.tsv",
+    "panel_high_tsv_path": "data/metabolites_lists/csf_panel_high_confidence.tsv",
+    "panel_medium_tsv_path": "data/metabolites_lists/csf_panel_medium_confidence.tsv",
+    "panel_optional_tsv_path": "data/metabolites_lists/csf_panel_optional.tsv",
+    "panel_presence_prob_core": 1.0,
+    "panel_presence_prob_high": 0.3,
+    "panel_presence_prob_medium": 0.1,
+    "panel_presence_prob_optional": 0.01,
+    "input_profiles_tsv": "/home/paulina/Documents/Frameworks/data/SpinForge/synthetic/s23/synthetic_all23_csf_presat_height.without_csf_c1.tsv",
+    "input_profile_value_mode": "anchor_height",
+    "input_profile_order_mode": "shuffle",
+    "include_peak_metrics_in_metadata": false,
+    "metadata_hmdb_whitelist": [],
+    "metadata_name_whitelist": [],
+    "use_water_library": true,
+    "water_library_path": "/home/paulina/Documents/Frameworks/data/SpinForge/derived/presat/water_library_aug_minimal_50.h5",
+    "water_model_root": "/home/paulina/Documents/Frameworks/data/SpinForge/experimental/Grouped/1H_D2O_presat",
+    "water_reference_alias": "TSP-d4",
+    "water_gain": 1.1,
+    "water_ppm_min": -0.6,
+    "water_ppm_max": 10.2,
+    "water_points": 30000,
+    "water_reference_target_amp": 1000000,
+    "water_lam": "1.0e5",
+    "water_lam_outside": "1.0e8",
+    "water_tsp_gamma": 0.00026,
+    "water_tsp_sigma": 0.001415,
+    "water_extra_peak_gamma": 0.00038,
+    "water_extra_peak_sigma": 0.00076
+  },
+  "provenance": {
+    "inputs": {
+      "artifact_concentration_tsv": {
+        "sha256": "1b6a23475db3194c0089c6887094507d7ed470eb6f09e869a73e4367455ef20a",
+        "bytes": 946387,
+        "path": "metabolites_concentrations.tsv"
+      },
+      "artifact_spinbase_json_path": {
+        "sha256": "7b4358974fa4cb990ac3370b614c59efd67adf63051f814d83dd5ec1235ec78f",
+        "bytes": 2587690,
+        "path": "data/spinbase/spinbase_1h.json"
+      },
+      "constraints_yaml_path": {
+        "sha256": "a575ccf9b7d5245e74cf15b21e569db1e5aea7f8e88b9532a6caf9fb01d8ee0e",
+        "bytes": 578,
+        "path": "data/metabolites_lists/csf_constraints.yaml"
+      },
+      "input_profiles_tsv": {
+        "sha256": "bfb805f3cdd64ce4cbcd0d9d7c25b6d2b589e36888bbd0c4b293816a8cee469c",
+        "bytes": 51905951,
+        "path": "/home/paulina/Documents/Frameworks/data/SpinForge/synthetic/s23/synthetic_all23_csf_presat_height.without_csf_c1.tsv"
+      },
+      "manual_concentration_scales_tsv_path": {
+        "sha256": "3c4ece6ae96369fb4d7975428560259a0e22b6d8e121af334196c349da90cb94",
+        "bytes": 18684,
+        "path": "data/metabolites_lists/csf_manual_concentration_scales.tsv"
+      },
+      "metabolites_tsv_path": {
+        "sha256": "d906de6441590dc8b29315e335c5e969a1b55136cc74656b15331972d0841952",
+        "bytes": 3880,
+        "path": "data/metabolites_lists/csf_list.tsv"
+      },
+      "panel_core_tsv_path": {
+        "sha256": "6eea3fd51af85cd24374ecec4c4475d938d3c8f8caa5c40f6d17206b9c506d12",
+        "bytes": 1127,
+        "path": "data/metabolites_lists/csf_panel_core.tsv"
+      },
+      "panel_high_tsv_path": {
+        "sha256": "9b170c1ab04b632335fdab509ff45d79ce80399d58903c50a262b15a2aea6dc1",
+        "bytes": 1369,
+        "path": "data/metabolites_lists/csf_panel_high_confidence.tsv"
+      },
+      "panel_medium_tsv_path": {
+        "sha256": "056c813e41b919e949c1a3ac4b0d4cb7df540a619919e003c2e45bc8e2f02a4c",
+        "bytes": 1447,
+        "path": "data/metabolites_lists/csf_panel_medium_confidence.tsv"
+      },
+      "panel_optional_tsv_path": {
+        "sha256": "94000641c7307998593699b6b8564fd65e4b4d658b162bdf4295d4b2871c84f2",
+        "bytes": 418,
+        "path": "data/metabolites_lists/csf_panel_optional.tsv"
+      },
+      "signal_manual_positions_tsv_path": {
+        "sha256": "b1fc4c44e7996b8bd0cc4f77676068c248f70107307f3e0403e04fa3f5b0e1b7",
+        "bytes": 22713,
+        "path": "data/metabolites_lists/csf_signal_manual_positions.tsv"
+      },
+      "spinbase_json_path": {
+        "sha256": "c3888adc29fee5a19906ce5ce038d961dba0dd80ea2c7f1fd65487033f9973c8",
+        "bytes": 573730,
+        "path": "data/spinbase/spinbase_hmdb_csf_detected_1h.json"
+      },
+      "water_library_path": {
+        "sha256": "244e824fb27b203775599c8de7d498c384a43a9fcae4233c87aebb8613f6ee7c",
+        "bytes": 21482117,
+        "path": "/home/paulina/Documents/Frameworks/data/SpinForge/derived/presat/water_library_aug_minimal_50.h5"
+      },
+      "config_file": {
+        "sha256": "4811c870f225fe928f2d9853a50679610179f51ca4529a076bddf389546acb2f",
+        "bytes": 9308,
+        "path": "src/config_csf_c2.yaml"
+      }
+    },
+    "code": {
+      "available": true,
+      "commit": "2bf33245956799050856f651db149745935574cc",
+      "branch": "main",
+      "dirty": false,
+      "dirty_sha256": null,
+      "untracked_files": []
+    },
+    "environment": {
+      "python": "3.12.14",
+      "platform": "Linux-6.14.0-37-generic-x86_64-with-glibc2.39",
+      "numpy": "2.3.1",
+      "scipy": "1.16.0",
+      "h5py": "3.15.1",
+      "pandas": "2.3.1",
+      "yaml": "6.0.2"
+    }
+  },
+  "ppm_min": -1.0,
+  "ppm_max": 11.0,
+  "n_points": 30000,
+  "full_ppm_min": -1.0,
+  "full_ppm_max": 11.0,
+  "full_n_points": 30000,
+  "auto_adjust_n_points": true,
+  "ppm_step": 0.0004000133337777926,
+  "save_ppm_min": -2,
+  "save_ppm_max": 12,
+  "freq_mhz": 500.2423461256,
+  "gamma_range": [
+    0.00018,
+    0.00034
+  ],
+  "sigma_range": [
+    0.00128,
+    0.00155
+  ],
+  "shift_random": 0.003,
+  "intra_signal_shift_range": [
+    0.0,
+    0.0
+  ],
+  "noise_level": 5e-05,
+  "noise_colored_strength": 0.5,
+  "noise_colored_window": 31,
+  "partial_phase_chance": 0.0,
+  "max_phase_degs": 0.0,
+  "signal_phase_chance": 0.3,
+  "signal_phase0_range": [
+    -12.0,
+    12.0
+  ],
+  "signal_phase1_range": [
+    -40.0,
+    40.0
+  ],
+  "phase_distortion_very_mild_spectrum_prob": 0.2,
+  "phase_distortion_mild_spectrum_prob": 0.0,
+  "phase_distortion_normal_spectrum_prob": 0.1,
+  "phase_distortion_strong_spectrum_prob": 0.006,
+  "very_mild_partial_phase_chance": 0.03,
+  "very_mild_max_phase_degs": 1.2,
+  "very_mild_signal_phase_chance": 0.06,
+  "very_mild_signal_phase0_range": [
+    -1.2,
+    1.2
+  ],
+  "very_mild_signal_phase1_range": [
+    -3.0,
+    3.0
+  ],
+  "very_mild_global_phase0_range": [
+    -0.6,
+    0.6
+  ],
+  "very_mild_global_phase1_range": [
+    -1.5,
+    1.5
+  ],
+  "mild_partial_phase_chance": 0.0,
+  "mild_max_phase_degs": 0.0,
+  "mild_signal_phase_chance": 0.0,
+  "mild_signal_phase0_range": [
+    0.0,
+    0.0
+  ],
+  "mild_signal_phase1_range": [
+    0.0,
+    0.0
+  ],
+  "mild_global_phase0_range": [
+    0.0,
+    0.0
+  ],
+  "mild_global_phase1_range": [
+    0.0,
+    0.0
+  ],
+  "normal_partial_phase_chance": 0.12,
+  "normal_max_phase_degs": 5.5,
+  "normal_signal_phase_chance": 0.26,
+  "normal_signal_phase0_range": [
+    -9.0,
+    9.0
+  ],
+  "normal_signal_phase1_range": [
+    -28.0,
+    28.0
+  ],
+  "normal_global_phase0_range": [
+    -3.5,
+    3.5
+  ],
+  "normal_global_phase1_range": [
+    -10.0,
+    10.0
+  ],
+  "strong_partial_phase_chance": 0.1,
+  "strong_max_phase_degs": 5.5,
+  "strong_signal_phase_chance": 0.24,
+  "strong_signal_phase0_range": [
+    -9.0,
+    9.0
+  ],
+  "strong_signal_phase1_range": [
+    -28.0,
+    28.0
+  ],
+  "strong_global_phase0_range": [
+    -3.5,
+    3.5
+  ],
+  "strong_global_phase1_range": [
+    -10.0,
+    10.0
+  ],
+  "multiplet_artifact_spectrum_prob": 0.0,
+  "multiplet_artifact_signal_prob": 0.0,
+  "multiplet_phase0_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_phase1_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_subpeak_flip_prob": 0.0,
+  "multiplet_subpeak_flip_phase0_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_subpeak_flip_mode": "inner_pair",
+  "multiplet_flip_prob": 0.0,
+  "multiplet_flip_phase0_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_subpeak_balance_sigma": 0.0,
+  "multiplet_ripple_prob": 0.0,
+  "multiplet_ripple_amp_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_ripple_freq_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_ripple_width_range": [
+    0.0,
+    0.0
+  ],
+  "multiplet_artifact_min_peaks": 2,
+  "multiplet_artifact_name_whitelist": [],
+  "multiplet_artifact_hmdb_whitelist": [],
+  "multiplet_artifact_signal_whitelist": [],
+  "global_phase0_range": [
+    -5.0,
+    5.0
+  ],
+  "global_phase1_range": [
+    -18.0,
+    18.0
+  ],
+  "phase_pivot_ppm": 0.0,
+  "phase_distortion_spectrum_prob": 0.0,
+  "artifact_spectrum_prob": 0.0,
+  "artifact_count_range": [
+    1,
+    2
+  ],
+  "artifact_concentration_tsv": "metabolites_concentrations.tsv",
+  "artifact_spinbase_json_path": "data/spinbase/spinbase_1h.json",
+  "artifact_source_biospecimens": [
+    "Blood",
+    "Cerebrospinal Fluid (CSF)"
+  ],
+  "artifact_concentration_scale_range": [
+    0.25,
+    1.0
+  ],
+  "standard_alias": "TSP-d4",
+  "standard_concentration": 1000000.0,
+  "reference_scale_mode": "height",
+  "reference_target_amp": 1000000,
+  "reference_target_ppm": 0.0,
+  "reference_window": 0.2,
+  "concentration_mode": "integral",
+  "normalize_peak_heights": false,
+  "input_profiles_tsv": "/home/paulina/Documents/Frameworks/data/SpinForge/synthetic/s23/synthetic_all23_csf_presat_height.without_csf_c1.tsv",
+  "input_profile_value_mode": "anchor_height",
+  "use_water_library": true,
+  "water_library_path": "/home/paulina/Documents/Frameworks/data/SpinForge/derived/presat/water_library_aug_minimal_50.h5",
+  "water_gain": 1.1,
+  "water_selection_mode": "sequential",
+  "constraints_yaml_path": "data/metabolites_lists/csf_constraints.yaml",
+  "use_baseline_library": false,
+  "baseline_library_path": null,
+  "baseline_gain": 1.0,
+  "baseline_fit_lam": 10000000.0,
+  "baseline_fit_p": 0.005,
+  "baseline_fit_iter": 10,
+  "baseline_correct_before_save": false,
+  "actual_count": 12500,
+  "complete": true
+}
